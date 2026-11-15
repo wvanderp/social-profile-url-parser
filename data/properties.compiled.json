@@ -4070,7 +4070,7 @@
   {
     "property": "P1415",
     "propertyLabel": "Oxford Dictionary of National Biography ID",
-    "urlFormatter": "https://www.oxforddnb.com/view/article/$1",
+    "urlFormatter": "https://doi.org/10.1093/ref:odnb/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:dx\\.|www\\.)?doi\\.org\\/10\\.1093\\/ref:odnb\\/(\\d{1,6})"
@@ -7578,7 +7578,7 @@
   },
   {
     "property": "P2369",
-    "propertyLabel": "Scorebar / Soccerway person ID",
+    "propertyLabel": "Soccerway/Scorebar player ID (archived)",
     "urlFormatter": "https://web.archive.org/web/*/https://int.soccerway.com/players/-/$1/",
     "urlPatterns": [
       {
@@ -8455,7 +8455,6 @@
   {
     "property": "P2516",
     "propertyLabel": "Australian Ramsar site ID",
-    "urlFormatter": "https://www.environment.gov.au/cgi-bin/wetlands/ramsardetails.pl?refcode=$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?environment\\.gov\\.au\\/cgi-bin\\/wetlands\\/ramsardetails\\.pl\\?refcode=(\\d+)"
@@ -14729,10 +14728,10 @@
   {
     "property": "P3665",
     "propertyLabel": "L'Équipe football player ID",
-    "urlFormatter": "https://www.lequipe.fr/fiche/joueur/$1",
+    "urlFormatter": "https://www.lequipe.fr/Football/FootballFicheJoueur$1.html",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?lequipe\\.fr\\/fiche\\/[a-z\\-]+\\/(\\d+)"
+        "pattern": "https?:\\/\\/(?:www\\.)?lequipe\\.fr\\/Football\\/FootballFicheJoueur(\\d+)\\.html"
       }
     ]
   },
@@ -27111,10 +27110,10 @@
   {
     "property": "P5641",
     "propertyLabel": "PRELIB person ID",
-    "urlFormatter": "http://mshb.huma-num.fr/prelib/personne/$1/",
+    "urlFormatter": "http://crbc.huma-num.fr/prelib/personne/$1/",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/mshb\\.huma-num\\.fr\\/prelib\\/personne\\/([1-9]\\d*)\\/"
+        "pattern": "https?:\\/\\/crbc\\.huma-num\\.fr\\/prelib\\/personne\\/([1-9]\\d*)\\/"
       }
     ]
   },
@@ -29873,7 +29872,7 @@
   },
   {
     "property": "P6131",
-    "propertyLabel": "Soccerway team ID (archived)",
+    "propertyLabel": "Soccerway/Scorebar team ID (archived)",
     "urlFormatter": "https://web.archive.org/web/*/https://int.soccerway.com/teams/-/-/$1/",
     "urlPatterns": [
       {
@@ -32992,10 +32991,10 @@
   {
     "property": "P6696",
     "propertyLabel": "PRELIB organization ID",
-    "urlFormatter": "http://mshb.huma-num.fr/prelib/collectif/$1/",
+    "urlFormatter": "http://crbc.huma-num.fr/prelib/collectif/$1/",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/mshb\\.huma-num\\.fr\\/prelib\\/collectif\\/([1-9]\\d*)\\/"
+        "pattern": "https?:\\/\\/crbc\\.huma-num\\.fr\\/prelib\\/collectif\\/([1-9]\\d*)\\/"
       }
     ]
   },
@@ -37228,7 +37227,7 @@
   },
   {
     "property": "P7494",
-    "propertyLabel": "Scorebar / Soccerway match ID",
+    "propertyLabel": "Soccerway/Scorebar match ID (archived)",
     "urlFormatter": "https://web.archive.org/web/*/https://int.soccerway.com/matches/0000/00/00/-/-/-/-/$1/",
     "urlPatterns": [
       {
@@ -43666,7 +43665,7 @@
   {
     "property": "P8618",
     "propertyLabel": "World Tennis player ID",
-    "urlFormatter": "https://www.itftennis.com/en/players/$1",
+    "urlFormatter": "https://www.world.tennis/en/players/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?itftennis\\.com\\/en\\/players\\/([a-z-]+\\/800\\d+\\/[a-z]{3})"
@@ -44219,7 +44218,7 @@
   },
   {
     "property": "P8775",
-    "propertyLabel": "Soccerway venue ID",
+    "propertyLabel": "Soccerway venue ID (archived)",
     "urlFormatter": "https://web.archive.org/web/*/https://int.soccerway.com/venues/-/-/$1/",
     "urlPatterns": [
       {
@@ -56554,7 +56553,7 @@
     "urlFormatter": "https://www.raiplay.it/programmi/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?raiplay\\.it\\/programmi\\/([a-z0-9]+)"
+        "pattern": "https?:\\/\\/(?:www\\.)?raiplay\\.it\\/programmi\\/([a-z0-9\\-]+)"
       }
     ]
   },
@@ -72028,6 +72027,45 @@
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/memo\\.anpi\\.it\\/monumenti\\/([1-9]\\d{0,5})(?:\\/|$)"
+      }
+    ]
+  },
+  {
+    "property": "P15018",
+    "propertyLabel": "VSCO username",
+    "urlFormatter": "https://vsco.co/$1",
+    "urlPatterns": [
+      {
+        "pattern": "(?:https?:\\/\\/)?(?:www\\.)?vsco\\.co\\/([a-z\\d-]{3,})(?:\\/(?:gallery"
+      },
+      {
+        "pattern": "collection"
+      },
+      {
+        "pattern": "journal"
+      },
+      {
+        "pattern": "spaces)\\b.*)?\\/?"
+      }
+    ]
+  },
+  {
+    "property": "P15019",
+    "propertyLabel": "TURKPATENT geographical indication ID",
+    "urlFormatter": "https://ci.turkpatent.gov.tr/cografi-isaretler/detay/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https://ci\\.turkpatent\\.gov\\.tr/cografi-isaretler/detay/([1-9][0-9]*)/?(?:[?#].*)?"
+      }
+    ]
+  },
+  {
+    "property": "P15020",
+    "propertyLabel": "State Catalogue of Geographical Names (Belarus) ID",
+    "urlFormatter": "http://maps.by/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/maps\\.by\\/(view(?:rw{{!}}air{{!}}fgo{{!}}ate)\\/\\d+)"
       }
     ]
   }

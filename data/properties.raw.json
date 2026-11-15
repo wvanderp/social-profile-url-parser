@@ -660,7 +660,7 @@
     ],
     "propertyLabel": "SCN",
     "propertyDescription": "Satellite Catalog Number, 5- or 6-digit-number including leading zeros (e.g. '00266' or '100001')",
-    "propertyAltLabel": "NASA catalog number, NORAD Catalog Number, SATCAT no., Satellite Catalog Number, USSPACECOM object number, NORAD ID"
+    "propertyAltLabel": "NASA catalog number, NORAD Catalog Number, SATCAT no., Satellite Catalog Number, USSPACECOM object number, NORAD ID, AFSC Satellite Catalog Number"
   },
   {
     "property": "P380",
@@ -2825,7 +2825,7 @@
       }
     ],
     "propertyLabel": "ISBN-10",
-    "propertyDescription": "former identifier for a book (edition), ten digits. Used for all publications up to 2006 (convertible to ISBN-13 for some online catalogs; useful for old books or fac-similes not reedited since 2007)",
+    "propertyDescription": "former identifier for a book (edition), ten digits. Used for all publications up to 2006 (convertible to ISBN-13 for some online catalogs; useful for old books or facsimiles not reedited since 2007)",
     "propertyAltLabel": "isbn, International Standard Book Number-10, isbn-10, ISBN10"
   },
   {
@@ -3178,7 +3178,7 @@
     ],
     "propertyLabel": "Web of Science ResearcherID",
     "propertyDescription": "identifier for a researcher in a system for scientific authors, redirects to a Web of Science ID, along with P3829",
-    "propertyAltLabel": "Researcher ID, ResearcherID, RID, Web of Science ID, Web of Science Researcher ID, webofscience.com Researcher ID, WOS ID, WoS Researcher ID, WoS ResearcherID, WoS RID"
+    "propertyAltLabel": "Researcher ID, ResearcherID, RID, Web of Science ID, Web of Science Researcher ID, webofscience.com Researcher ID, WOS ID, WoS Researcher ID, WoS ResearcherID"
   },
   {
     "property": "P1054",
@@ -3394,7 +3394,8 @@
       }
     ],
     "propertyLabel": "Scopus EID",
-    "propertyDescription": "unique academic work identifier assigned in Scopus bibliographic database"
+    "propertyDescription": "unique academic work identifier assigned in Scopus bibliographic database",
+    "propertyAltLabel": "Scopus publication ID, Scopus article ID"
   },
   {
     "property": "P1155",
@@ -4655,7 +4656,7 @@
   },
   {
     "property": "P1415",
-    "urlFormatter": "https://www.oxforddnb.com/view/article/$1",
+    "urlFormatter": "https://doi.org/10.1093/ref:odnb/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:dx\\.|www\\.)?doi\\.org\\/10\\.1093\\/ref:odnb\\/(\\d{1,6})"
@@ -4668,7 +4669,7 @@
       }
     ],
     "propertyLabel": "Oxford Dictionary of National Biography ID",
-    "propertyDescription": "identifier used by the Oxford Dictionary of National Biography",
+    "propertyDescription": "old identifier used by the Oxford Dictionary of National Biography, see discussion page for details",
     "propertyAltLabel": "OBIN, ODNB ID, Oxford Biography Index Number, Oxford Dictionary of National Biography ID"
   },
   {
@@ -8742,8 +8743,8 @@
         "pattern": "https?:\\/\\/www\\.scorebar\\.com(?:\\/\\w+)?\\/players\\/[a-zA-Z\\-]+\\/(I?[1-9]\\d{0,6})\\/"
       }
     ],
-    "propertyLabel": "Scorebar / Soccerway person ID",
-    "propertyDescription": "identifier for an association football (soccer) player at the Scorebar website (previously Soccerway)",
+    "propertyLabel": "Soccerway/Scorebar player ID (archived)",
+    "propertyDescription": "former identifier for an association football (soccer) player at the Soccerway and Scorebar websites",
     "propertyAltLabel": "Soccerway person ID, Soccerway player ID, Scorebar person ID, Scorebar player ID"
   },
   {
@@ -9749,7 +9750,6 @@
   },
   {
     "property": "P2516",
-    "urlFormatter": "https://www.environment.gov.au/cgi-bin/wetlands/ramsardetails.pl?refcode=$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?environment\\.gov\\.au\\/cgi-bin\\/wetlands\\/ramsardetails\\.pl\\?refcode=(\\d+)"
@@ -9793,7 +9793,8 @@
       }
     ],
     "propertyLabel": "Ramsar Sites Information Service ID",
-    "propertyDescription": "identifier on the Ramsar Sites Information Service of a Ramsar site"
+    "propertyDescription": "identifier on the Ramsar Sites Information Service of a Ramsar site",
+    "propertyAltLabel": "International Ramsar site number, RSIS ID"
   },
   {
     "property": "P2526",
@@ -17025,15 +17026,15 @@
   },
   {
     "property": "P3665",
-    "urlFormatter": "https://www.lequipe.fr/fiche/joueur/$1",
+    "urlFormatter": "https://www.lequipe.fr/Football/FootballFicheJoueur$1.html",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?lequipe\\.fr\\/fiche\\/[a-z\\-]+\\/(\\d+)"
+        "pattern": "https?:\\/\\/(?:www\\.)?lequipe\\.fr\\/Football\\/FootballFicheJoueur(\\d+)\\.html"
       }
     ],
     "propertyLabel": "L'Équipe football player ID",
-    "propertyDescription": "ID of a football player by L'Équipe",
-    "propertyAltLabel": "https://www.lequipe.fr/, https://www.lequipe.fr/Football/, lequipe.fr football player ID, www.lequipe.fr/"
+    "propertyDescription": "identifier for an association football player at the L'Équipe website",
+    "propertyAltLabel": "lequipe.fr football player ID"
   },
   {
     "property": "P3666",
@@ -24249,7 +24250,7 @@
     ],
     "propertyLabel": "National Library of Brazil ID",
     "propertyDescription": "identifier for an element in the database of the National Library of Brazil",
-    "propertyAltLabel": "NLB ID, BLBNB ID, BNB ID"
+    "propertyAltLabel": "NLB ID, BLBNB ID, BNB ID, BLBNB"
   },
   {
     "property": "P4623",
@@ -31211,10 +31212,10 @@
   },
   {
     "property": "P5641",
-    "urlFormatter": "http://mshb.huma-num.fr/prelib/personne/$1/",
+    "urlFormatter": "http://crbc.huma-num.fr/prelib/personne/$1/",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/mshb\\.huma-num\\.fr\\/prelib\\/personne\\/([1-9]\\d*)\\/"
+        "pattern": "https?:\\/\\/crbc\\.huma-num\\.fr\\/prelib\\/personne\\/([1-9]\\d*)\\/"
       }
     ],
     "propertyLabel": "PRELIB person ID",
@@ -34367,8 +34368,8 @@
         "pattern": "https?:\\/\\/www\\.scorebar\\.com(?:\\/\\w+)?\\/teams\\/(?:[a-zA-Z\\-]+)\\/(?:[a-zA-Z\\-]+)\\/([1-9]\\d*)\\/"
       }
     ],
-    "propertyLabel": "Soccerway team ID (archived)",
-    "propertyDescription": "identifier for an association football (soccer) team at the former Soccerway website (archived link)",
+    "propertyLabel": "Soccerway/Scorebar team ID (archived)",
+    "propertyDescription": "former identifier for an association football (soccer) team at the Soccerway and Scorebar websites",
     "propertyAltLabel": "Soccerway team ID, Scorebar team ID"
   },
   {
@@ -37925,10 +37926,10 @@
   },
   {
     "property": "P6696",
-    "urlFormatter": "http://mshb.huma-num.fr/prelib/collectif/$1/",
+    "urlFormatter": "http://crbc.huma-num.fr/prelib/collectif/$1/",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/mshb\\.huma-num\\.fr\\/prelib\\/collectif\\/([1-9]\\d*)\\/"
+        "pattern": "https?:\\/\\/crbc\\.huma-num\\.fr\\/prelib\\/collectif\\/([1-9]\\d*)\\/"
       }
     ],
     "propertyLabel": "PRELIB organization ID",
@@ -42792,8 +42793,8 @@
         "pattern": "https?:\\/\\/www\\.scorebar\\.com(?:\\/:\\w+)\\/matches\\/\\d{4}\\/\\d{2}\\/\\d{2}\\/[a-z\\-\\d]+\\/[a-z\\-\\d]+\\/[a-z\\-\\d]+\\/[a-z\\-\\d]+\\/([1-9]\\d*)\\/"
       }
     ],
-    "propertyLabel": "Scorebar / Soccerway match ID",
-    "propertyDescription": "identifier for an association football (soccer) match at the Scorebar website (previously Soccerway)",
+    "propertyLabel": "Soccerway/Scorebar match ID (archived)",
+    "propertyDescription": "former identifier for an association football (soccer) match at the Soccerway and Scorebar websites",
     "propertyAltLabel": "Soccerway match ID, Scorebar match ID"
   },
   {
@@ -50156,7 +50157,7 @@
   },
   {
     "property": "P8618",
-    "urlFormatter": "https://www.itftennis.com/en/players/$1",
+    "urlFormatter": "https://www.world.tennis/en/players/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?itftennis\\.com\\/en\\/players\\/([a-z-]+\\/800\\d+\\/[a-z]{3})"
@@ -50808,8 +50809,8 @@
         "pattern": "https?:\\/\\/(?:\\w+)\\.soccerway\\.com\\/venues\\/(?:[a-zA-Z\\-]+)\\/(?:[a-zA-Z\\-]+)\\/([1-9]\\d*)\\/"
       }
     ],
-    "propertyLabel": "Soccerway venue ID",
-    "propertyDescription": "identifier for an association football (soccer) venue at the Soccerway website",
+    "propertyLabel": "Soccerway venue ID (archived)",
+    "propertyDescription": "former identifier for an association football (soccer) venue at the Soccerway website",
     "propertyAltLabel": "Soccerway stadium ID"
   },
   {
@@ -62026,7 +62027,7 @@
     ],
     "propertyLabel": "LDT@Library Authority ID",
     "propertyDescription": "identifier for personal name authorities in LDT @ Library",
-    "propertyAltLabel": "ld.ncl.edu.tw Authority ID, LDT@Library Authority ID, Linked Open Data Taiwan@Library Authority ID"
+    "propertyAltLabel": "LDT@Library Authority ID, ld.ncl.edu.tw Authority ID, Linked Open Data Taiwan@Library Authority ID"
   },
   {
     "property": "P10490",
@@ -65111,7 +65112,7 @@
     "urlFormatter": "https://www.raiplay.it/programmi/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?raiplay\\.it\\/programmi\\/([a-z0-9]+)"
+        "pattern": "https?:\\/\\/(?:www\\.)?raiplay\\.it\\/programmi\\/([a-z0-9\\-]+)"
       }
     ],
     "propertyLabel": "RaiPlay ID",
@@ -76172,7 +76173,8 @@
       }
     ],
     "propertyLabel": "Emerald Group Publishing journal ID",
-    "propertyDescription": "identifier for a scientific journal published by Emerald Group Publishing"
+    "propertyDescription": "identifier for a scientific journal published by Emerald Group Publishing",
+    "propertyAltLabel": "Emerald Publishing journal ID, emeraldpublishing.com journal ID"
   },
   {
     "property": "P12906",
@@ -77488,8 +77490,8 @@
       }
     ],
     "propertyLabel": "L'Équipe basketball player ID",
-    "propertyDescription": "identifier for a basketball player on the website lequipe.fr",
-    "propertyAltLabel": "lequipe.fr"
+    "propertyDescription": "identifier for a basketball player at the L'Équipe website",
+    "propertyAltLabel": "lequipe.fr basketball player ID"
   },
   {
     "property": "P13102",
@@ -82215,7 +82217,8 @@
       }
     ],
     "propertyLabel": "Natalie ID",
-    "propertyDescription": "ID for Natalie database"
+    "propertyDescription": "ID for Natalie database",
+    "propertyAltLabel": "Natalie identifier"
   },
   {
     "property": "P14492",
@@ -82878,5 +82881,47 @@
     ],
     "propertyLabel": "MEMO ID",
     "propertyDescription": "identifier for a memorial (plaque, cippus, monument, Stolperstein, grave) in MEMO, the database of the National Association of Italian Partisans (ANPI)"
+  },
+  {
+    "property": "P15018",
+    "urlFormatter": "https://vsco.co/$1",
+    "urlPatterns": [
+      {
+        "pattern": "(?:https?:\\/\\/)?(?:www\\.)?vsco\\.co\\/([a-z\\d-]{3,})(?:\\/(?:gallery"
+      },
+      {
+        "pattern": "collection"
+      },
+      {
+        "pattern": "journal"
+      },
+      {
+        "pattern": "spaces)\\b.*)?\\/?"
+      }
+    ],
+    "propertyLabel": "VSCO username",
+    "propertyDescription": "username of this person or organization on the photo and video platform VSCO"
+  },
+  {
+    "property": "P15019",
+    "urlFormatter": "https://ci.turkpatent.gov.tr/cografi-isaretler/detay/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https://ci\\.turkpatent\\.gov\\.tr/cografi-isaretler/detay/([1-9][0-9]*)/?(?:[?#].*)?"
+      }
+    ],
+    "propertyLabel": "TURKPATENT geographical indication ID",
+    "propertyDescription": "identifier for a registered geographical indication in the Turkish Patent and Trademark Office's online portal"
+  },
+  {
+    "property": "P15020",
+    "urlFormatter": "http://maps.by/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/maps\\.by\\/(view(?:rw{{!}}air{{!}}fgo{{!}}ate)\\/\\d+)"
+      }
+    ],
+    "propertyLabel": "State Catalogue of Geographical Names (Belarus) ID",
+    "propertyDescription": "identifier of a geographical object in the State Catalogue of Geographical Names of the Republic of Belarus (maps.by)"
   }
 ]
