@@ -72036,16 +72036,7 @@
     "urlFormatter": "https://vsco.co/$1",
     "urlPatterns": [
       {
-        "pattern": "(?:https?:\\/\\/)?(?:www\\.)?vsco\\.co\\/([a-z\\d-]{3,})(?:\\/(?:gallery"
-      },
-      {
-        "pattern": "collection"
-      },
-      {
-        "pattern": "journal"
-      },
-      {
-        "pattern": "spaces)\\b.*)?\\/?"
+        "pattern": "(?:https?:\\/\\/)?(?:www\\.)?vsco\\.co\\/([a-z\\d-]{3,})(?:\\/(?:gallery|journal|collection|spaces|media)\\b.*)?\\/?"
       }
     ]
   },
@@ -72066,6 +72057,16 @@
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/maps\\.by\\/(view(?:rw{{!}}air{{!}}fgo{{!}}ate)\\/\\d+)"
+      }
+    ]
+  },
+  {
+    "property": "P15027",
+    "propertyLabel": "GitHub Advisory Database ID",
+    "urlFormatter": "https://github.com/advisories/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https://github.com/advisories/(GHSA(?:-[23456789cfghjmpqrvwx]{4}){3})"
       }
     ]
   }

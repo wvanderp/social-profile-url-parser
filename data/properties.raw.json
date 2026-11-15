@@ -62027,7 +62027,7 @@
     ],
     "propertyLabel": "LDT@Library Authority ID",
     "propertyDescription": "identifier for personal name authorities in LDT @ Library",
-    "propertyAltLabel": "LDT@Library Authority ID, ld.ncl.edu.tw Authority ID, Linked Open Data Taiwan@Library Authority ID"
+    "propertyAltLabel": "ld.ncl.edu.tw Authority ID, LDT@Library Authority ID, Linked Open Data Taiwan@Library Authority ID"
   },
   {
     "property": "P10490",
@@ -82887,16 +82887,7 @@
     "urlFormatter": "https://vsco.co/$1",
     "urlPatterns": [
       {
-        "pattern": "(?:https?:\\/\\/)?(?:www\\.)?vsco\\.co\\/([a-z\\d-]{3,})(?:\\/(?:gallery"
-      },
-      {
-        "pattern": "collection"
-      },
-      {
-        "pattern": "journal"
-      },
-      {
-        "pattern": "spaces)\\b.*)?\\/?"
+        "pattern": "(?:https?:\\/\\/)?(?:www\\.)?vsco\\.co\\/([a-z\\d-]{3,})(?:\\/(?:gallery|journal|collection|spaces|media)\\b.*)?\\/?"
       }
     ],
     "propertyLabel": "VSCO username",
@@ -82923,5 +82914,16 @@
     ],
     "propertyLabel": "State Catalogue of Geographical Names (Belarus) ID",
     "propertyDescription": "identifier of a geographical object in the State Catalogue of Geographical Names of the Republic of Belarus (maps.by)"
+  },
+  {
+    "property": "P15027",
+    "urlFormatter": "https://github.com/advisories/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https://github.com/advisories/(GHSA(?:-[23456789cfghjmpqrvwx]{4}){3})"
+      }
+    ],
+    "propertyLabel": "GitHub Advisory Database ID",
+    "propertyDescription": "identifier for a cybersecurity vulnerability listed in the GitHub Advisory Database"
   }
 ]
