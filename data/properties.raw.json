@@ -82710,7 +82710,7 @@
     ],
     "propertyLabel": "UkrBIN ID",
     "propertyDescription": "identifier for a taxon in the Ukrainian Biodiversity Information Network database",
-    "propertyAltLabel": "UkrBIN taxon ID, UkrBIN species ID, UkrBIN taxon identifier"
+    "propertyAltLabel": "UkrBIN species ID, UkrBIN taxon ID, UkrBIN taxon identifier"
   },
   {
     "property": "P14883",
