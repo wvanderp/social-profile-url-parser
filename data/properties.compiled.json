@@ -2227,7 +2227,7 @@
   {
     "property": "P884",
     "propertyLabel": "State Water Register Code (Russia)",
-    "urlFormatter": "https://voda.toolforge.org/gvr?id=$1",
+    "urlFormatter": "https://verum.icu/index.php?claster=gvr&q=$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/verum\\.icu\\/index\\.php\\?claster=gvr&q=(\\d{23})"
@@ -2525,10 +2525,10 @@
     "urlFormatter": "https://www.mycobank.org/MB/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?mycobank\\.org/page/Name(?: |%20)details(?: |%20)page/field/Mycobank(?: |%20)%23/([1-9][0-9]{0,5})"
+        "pattern": "https?:\\/\\/(?:www\\.)?mycobank\\.org\\/MB\\/([1-9][0-9]{0,5})"
       },
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?mycobank\\.org\\/MB\\/([1-9][0-9]{0,5})"
+        "pattern": "https?:\\/\\/(?:www\\.)?mycobank\\.org\\/page\\/Name(?: |%20)details(?: |%20)page\\/field\\/Mycobank(?: |%20)%23\\/([1-9][0-9]{0,5})"
       }
     ]
   },
@@ -4844,7 +4844,7 @@
   {
     "property": "P1702",
     "propertyLabel": "DGPC ID",
-    "urlFormatter": "https://servicos.dgpc.gov.pt/pesquisapatrimonioimovel/detalhes.php?code=$1",
+    "urlFormatter": "https://imovel2.patrimoniocultural.gov.pt/detalhes.php?code=$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?patrimoniocultural\\.pt\\/pt\\/patrimonio\\/patrimonio-imovel\\/pesquisa-do-patrimonio\\/classificado-ou-em-vias-de-classificacao\\/geral\\/view\\/(\\d+)"
@@ -6221,7 +6221,7 @@
   },
   {
     "property": "P2002",
-    "propertyLabel": "X (Twitter) username",
+    "propertyLabel": "X username",
     "urlFormatter": "https://x.com/$1",
     "urlPatterns": [
       {
@@ -8245,7 +8245,7 @@
   },
   {
     "property": "P2484",
-    "propertyLabel": "NCES school ID",
+    "propertyLabel": "NCES public school ID",
     "urlFormatter": "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=$1",
     "urlPatterns": [
       {
@@ -9345,7 +9345,7 @@
   {
     "property": "P2730",
     "propertyLabel": "ISSF athlete ID",
-    "urlFormatter": "https://www.issf-sports.org/athletes/athlete.ashx?personissfid=$1",
+    "urlFormatter": "https://www.issf-sports.org/athletes/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?issf-sports\\.org\\/athletes\\/athlete\\.ashx\\?personissfid=(SH[A-Z]{3}[MW][0-9]{10})"
@@ -11104,10 +11104,10 @@
   {
     "property": "P3083",
     "propertyLabel": "SIMBAD ID",
-    "urlFormatter": "https://simbad.u-strasbg.fr/simbad/sim-id?Ident=$1",
+    "urlFormatter": "https://simbad.cfa.harvard.edu/simbad/sim-basic?Ident=$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/simbad\\.u-strasbg\\.fr\\/simbad\\/[a-z-]+\\?Ident=([^#]+)"
+        "pattern": "https?:\\/\\/simbad\\.cfa\\.harvard\\.edu\\/simbad\\/[a-z-]+\\?Ident=([^#]+)"
       }
     ]
   },
@@ -13454,10 +13454,10 @@
   {
     "property": "P3480",
     "propertyLabel": "base Mémoire reference",
-    "urlFormatter": "https://www.culture.gouv.fr/public/mistral/memoire_fr?ACTION=CHERCHER&FIELD_1=REF&VALUE_1=$1",
+    "urlFormatter": "https://pop.culture.gouv.fr/notice/memoire/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?culture\\.gouv\\.fr\\/public\\/mistral\\/memoire_fr\\?ACTION=CHERCHER&FIELD_1=REF&VALUE_1=([0-9A-Z_]*)"
+        "pattern": "https?:\\/\\/(?:www\\.)?pop\\.culture\\.gouv\\.fr\\/notice\\/memoire\\/([0-9A-Z_]*)"
       }
     ]
   },
@@ -18780,7 +18780,7 @@
   },
   {
     "property": "P4276",
-    "propertyLabel": "Cinémathèque québécoise work ID",
+    "propertyLabel": "Cinémathèque québécoise work ID (archived)",
     "urlFormatter": "https://web.archive.org/web/*/https://collections.cinematheque.qc.ca/recherche/oeuvres/fiche/$1",
     "urlPatterns": [
       {
@@ -20127,7 +20127,7 @@
   {
     "property": "P4486",
     "propertyLabel": "Google Play developer ID",
-    "urlFormatter": "https://play.google.com/store/apps/developer?id=$1",
+    "urlFormatter": "https://play.google.com/store/apps/dev?id=$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/play\\.google\\.com\\/store\\/apps\\/dev\\?id=(\\d+)"
@@ -28069,7 +28069,7 @@
   {
     "property": "P5799",
     "propertyLabel": "AustLII ID",
-    "urlFormatter": "https://www.austlii.edu.au/$1.html",
+    "urlFormatter": "https://www.austlii.edu.au/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?austlii\\.edu\\.au\\/(au/(cases|legis|other)(/\\w*){3-5})\\.html"
@@ -29676,10 +29676,10 @@
   {
     "property": "P6100",
     "propertyLabel": "YÖK Academic Profile ID",
-    "urlFormatter": "https://akademik.yok.gov.tr/AkademikArama/AkademisyenGorevOgrenimBilgileri?islem=direct&authorId=$1",
+    "urlFormatter": "https://akademik.yok.gov.tr/academician-details?authorGuidId=$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/akademik\\.yok\\.gov\\.tr\\/AkademikArama\\/AkademisyenGorevOgrenimBilgileri\\?islem=direct&authorId=([0-9A-F]{16})"
+        "pattern": "https?://akademik\\.yok\\.gov\\.tr/academician-details\\?authorGuidId=([0-9A-F]{16})"
       }
     ]
   },
@@ -31188,7 +31188,7 @@
   {
     "property": "P6356",
     "propertyLabel": "IHOI work ID",
-    "urlFormatter": "https://www.ihoi.org/app/photopro.sk/ihoi_icono/detail?docid=$1&lang=eng",
+    "urlFormatter": "https://www.ihoi.org/ihoi/frompermalink?document=$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?ihoi\\.org\\/app\\/photopro\\.sk\\/ihoi_icono\\/detail\\?docid=([1-9]\\d*)&lang=eng"
@@ -34100,7 +34100,7 @@
   },
   {
     "property": "P6896",
-    "propertyLabel": "Djshop artist ID",
+    "propertyLabel": "Djshop artist ID (archived)",
     "urlFormatter": "https://web.archive.org/web/*/https://www.djshop.de/de/artist/$1/1",
     "urlPatterns": [
       {
@@ -37424,6 +37424,9 @@
     "urlFormatter": "http://www.skcinema.sk/arl-sfu/sk/detail-sfu_un_auth-$1",
     "urlPatterns": [
       {
+        "pattern": "https?:\\/\\/(?:www\\.)?skcinema\\.sk\\/arl-sfu\\/sk\\/detail-sfu_un_auth-(\\d{7})"
+      },
+      {
         "pattern": "https?:\\/\\/(?:www\\.)?skcinema\\.sk\\/arl-sfu\\/sk\\/detail\\/\\?idx=sfu_un_auth\\*(\\d{7})"
       }
     ]
@@ -38613,10 +38616,31 @@
     "urlFormatter": "https://data.europeana.eu/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?europeana\\.eu\\/(?:\\w\\w)\\/(collections\\/(?:place|agent|concept|organisation|person)\\/\\d+)"
+        "pattern": "https?:\\/\\/(?:www\\.)?europeana\\.eu\\/(?:[a-z]{2}\\/)?collections\\/organisation\\/([1-9]\\d*)",
+        "replacement": "organisation/\\1"
       },
       {
-        "pattern": "https?:\\/\\/data\\.europeana\\.eu\\/((place|agent|concept|organisation)/base/[1-9]\\d+)"
+        "pattern": "https?:\\/\\/(?:www\\.)?europeana\\.eu\\/(?:[a-z]{2}\\/)?collections\\/person\\/([1-9]\\d*)",
+        "replacement": "agent/\\1"
+      },
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?europeana\\.eu\\/(?:[a-z]{2}\\/)?collections\\/place\\/([1-9]\\d*)",
+        "replacement": "place/\\1"
+      },
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?europeana\\.eu\\/(?:[a-z]{2}\\/)?collections\\/time\\/([1-9]\\d*)",
+        "replacement": "timespan/\\1"
+      },
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?europeana\\.eu\\/(?:[a-z]{2}\\/)?collections\\/topic\\/([1-9]\\d*)",
+        "replacement": "concept/\\1"
+      },
+      {
+        "pattern": "https?:\\/\\/data\\.europeana\\.eu\\/(place|agent|concept|timespan)\\/(?:base\\/)?([1-9]\\d*)",
+        "replacement": "\\1/\\2"
+      },
+      {
+        "pattern": "https?:\\/\\/data\\.europeana\\.eu\\/organi[sz]ation\\/([1-9]\\d*)"
       }
     ]
   },
@@ -38693,10 +38717,10 @@
   {
     "property": "P7716",
     "propertyLabel": "ACMA Broadcast Service Licence Number",
-    "urlFormatter": "https://web.acma.gov.au/rrl/licence_search.results_page?pQRY=$1^|^Broadcast+Service+Licence&pSUB_TYPE=BSL+Number^|^Service&pEXACT_IND=matches^|^matches",
+    "urlFormatter": "https://www.acma.gov.au/register-radiocommunication-licences-rrl#/licences/B$1/licences",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/web\\.acma\\.gov\\.au\\/rrl\\/licence_search\\.results_page\\?pQRY=(\\d+)^|^Broadcast\\+Service\\+Licence&pSUB_TYPE=BSL\\+Number^|^Service&pEXACT_IND=matches^|^matches"
+        "pattern": "https://www.acma.gov.au/register-radiocommunication-licences-rrl#/licences/B(\\d+)/licences"
       }
     ]
   },
@@ -50511,6 +50535,9 @@
     "urlFormatter": "https://volleybox.net/wd-$1",
     "urlPatterns": [
       {
+        "pattern": "https?:\\/\\/(?:beach\\.|www\\.)?volleybox\\.net\\/[a-z-]+-([tp]\\d+)"
+      },
+      {
         "pattern": "https?:\\/\\/(?:women\\.|www\\.)?volleybox\\.net\\/(?:[a-z]{2}\\/)[a-z-]+-(p\\d+)"
       },
       {
@@ -53905,6 +53932,16 @@
     ]
   },
   {
+    "property": "P10492",
+    "propertyLabel": "USP Production Repository ID",
+    "urlFormatter": "https://repositorio.usp.br/item/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/repositorio\\.usp\\.br\\/item\\/(\\d{9})"
+      }
+    ]
+  },
+  {
     "property": "P10494",
     "propertyLabel": "United Russia member ID",
     "urlFormatter": "https://er.ru/person/$1",
@@ -54835,6 +54872,9 @@
     "urlPatterns": [
       {
         "pattern": "https:\\/\\/mapcarta\\.com\\/W(\\d+)"
+      },
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?openstreetmap\\.org\\/edit\\?way=(\\d+)"
       },
       {
         "pattern": "https?:\\/\\/(?:www\\.)?openstreetmap\\.org\\/way\\/(\\d+)"
@@ -61650,7 +61690,7 @@
   },
   {
     "property": "P12140",
-    "propertyLabel": "Il Sole 24 Ore person ID",
+    "propertyLabel": "Il Sole 24 Ore person ID (archived)",
     "urlFormatter": "https://web.archive.org/web/2/https://cinema.ilsole24ore.com/biografia/$1/",
     "urlPatterns": [
       {
@@ -67545,6 +67585,9 @@
     "urlFormatter": "https://twbsball.dils.tku.edu.tw/index.php?title=$1",
     "urlPatterns": [
       {
+        "pattern": "https?:\\/\\/twbsball\\.dils\\.tku\\.edu\\.tw\\/index\\.php\\/([^#<>\\[\\]{}|]+)"
+      },
+      {
         "pattern": "https?:\\/\\/twbsball\\.dils\\.tku\\.edu\\.tw\\/wiki\\/index\\.php\\/([^#<>\\[\\]{}|]+)"
       }
     ]
@@ -67735,7 +67778,7 @@
     "urlFormatter": "https://regarts.huma-num.fr/eleves/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/regarts\\.huma-num\\.fr\\/eleves\\/(\\d\\.\\d{4})"
+        "pattern": "https?:\\/\\/regarts\\.huma-num\\.fr\\/eleves\\/(\\d\\.\\d{4}(_\\d\\.\\d{4})?)"
       }
     ]
   },
@@ -71969,7 +72012,7 @@
   },
   {
     "property": "P14983",
-    "propertyLabel": "NicoNicoPedia article ID",
+    "propertyLabel": "NicoNico Pedia article ID",
     "urlFormatter": "https://dic.nicovideo.jp/id/$1",
     "urlPatterns": [
       {
@@ -72051,22 +72094,52 @@
     ]
   },
   {
-    "property": "P15020",
-    "propertyLabel": "State Catalogue of Geographical Names (Belarus) ID",
-    "urlFormatter": "http://maps.by/$1",
-    "urlPatterns": [
-      {
-        "pattern": "https?:\\/\\/maps\\.by\\/(view(?:rw{{!}}air{{!}}fgo{{!}}ate)\\/\\d+)"
-      }
-    ]
-  },
-  {
     "property": "P15027",
     "propertyLabel": "GitHub Advisory Database ID",
     "urlFormatter": "https://github.com/advisories/$1",
     "urlPatterns": [
       {
         "pattern": "https://github.com/advisories/(GHSA(?:-[23456789cfghjmpqrvwx]{4}){3})"
+      }
+    ]
+  },
+  {
+    "property": "P15069",
+    "propertyLabel": "Gay Erotic Video Index director ID",
+    "urlFormatter": "https://gayeroticvideoindex.com/director/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?gayeroticvideoindex\\.com\\/director\\/(\\d+)"
+      }
+    ]
+  },
+  {
+    "property": "P15071",
+    "propertyLabel": "Gay Erotic Video Index film ID",
+    "urlFormatter": "https://gayeroticvideoindex.com/video/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?gayeroticvideoindex\\.com\\/video\\/(\\d+)"
+      }
+    ]
+  },
+  {
+    "property": "P15072",
+    "propertyLabel": "Gay Erotic Video Index performer ID",
+    "urlFormatter": "https://gayeroticvideoindex.com/performer/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?gayeroticvideoindex\\.com\\/performer\\/(\\d+)"
+      }
+    ]
+  },
+  {
+    "property": "P15073",
+    "propertyLabel": "National Film Archive Library ID",
+    "urlFormatter": "https://arl.nfa.cz/arl-nfa/cs/detail-nfa_un_auth-$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/arl\\.nfa\\.cz\\/arl-nfa\\/[a-z]+\\/detail-nfa_un_auth-(\\d{7})"
       }
     ]
   }
