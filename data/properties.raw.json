@@ -2225,7 +2225,7 @@
     ],
     "propertyLabel": "ITIS TSN",
     "propertyDescription": "identifier for a taxon in the Integrated Taxonomic Information System",
-    "propertyAltLabel": "itis, Integrated Taxonomic Information System Taxonomic Serial Number, ITIS ID"
+    "propertyAltLabel": "itis, Integrated Taxonomic Information System Taxonomic Serial Number, ITIS ID, TSN, Taxonomic Serial Number"
   },
   {
     "property": "P818",
@@ -2682,6 +2682,9 @@
       {
         "pattern": "https?:\\/\\/europepmc\\.org\\/articles\\/PMC(\\d+)\\/?",
         "replacement": "\\1"
+      },
+      {
+        "pattern": "https?:\\/\\/pmc\\.ncbi\\.nlm\\.nih\\.gov\\/articles\\/PMC(\\d+)\\/?"
       }
     ],
     "propertyLabel": "PMC publication ID",
@@ -9517,7 +9520,7 @@
       }
     ],
     "propertyLabel": "NCES public school ID",
-    "propertyDescription": "identifier for a public or private K-12 school in the United States"
+    "propertyDescription": "identifier for a public K-12 school in the United States"
   },
   {
     "property": "P2485",
@@ -9596,9 +9599,6 @@
     "urlPatterns": [
       {
         "pattern": "https:\\/\\/kirint\\.kir\\.hu\\/IntezmenyKereso\\/Intezmeny\\/Index\\/(\\d{6})"
-      },
-      {
-        "pattern": "https?:\\/\\/(?:www\\.)?oktatas\\.hu\\/hivatali_ugyek\\/kir_intezmenykereso\\/!KIR_Intezmenykereso\\/Intezmeny\\/Index\\/(\\d{6})"
       }
     ],
     "propertyLabel": "OM institution ID",
@@ -16410,10 +16410,10 @@
   },
   {
     "property": "P3596",
-    "urlFormatter": "https://www.kulturarv.dk/fundogfortidsminder/Lokalitet/$1",
+    "urlFormatter": "https://kulturarv.slks.dk/lokaliteter/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?kulturarv\\.dk\\/fundogfortidsminder\\/Lokalitet\\/([1-9]\\d*)"
+        "pattern": "https?:\\/\\/kulturarv\\.slks\\.dk\\/lokaliteter\\/([1-9]\\d*)"
       }
     ],
     "propertyLabel": "Danish ancient monument ID",
@@ -18653,10 +18653,10 @@
   },
   {
     "property": "P3882",
-    "urlFormatter": "https://www.tilastopaja.info/beta/athletes/women/$1",
+    "urlFormatter": "https://www.tilastopaja.info/athletes/women/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?tilastopaja\\.info\\/beta\\/women\\/([1-9]\\d*)"
+        "pattern": "https?:\\/\\/(?:www\\.)?tilastopaja\\.info\\/athletes\\/women\\/([1-9]\\d*)"
       }
     ],
     "propertyLabel": "Tilastopaja female athlete ID",
@@ -18675,10 +18675,10 @@
   },
   {
     "property": "P3884",
-    "urlFormatter": "https://www.tilastopaja.info/beta/athletes/men/$1",
+    "urlFormatter": "https://www.tilastopaja.info/athletes/men/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?tilastopaja\\.info\\/beta\\/men\\/([1-9]\\d*)"
+        "pattern": "https?:\\/\\/(?:www\\.)?tilastopaja\\.info\\/athletes\\/men\\/([1-9]\\d*)"
       }
     ],
     "propertyLabel": "Tilastopaja male athlete ID",
@@ -25182,10 +25182,10 @@
   },
   {
     "property": "P4741",
-    "urlFormatter": "https://www.openedition.org/$1",
+    "urlFormatter": "https://catalogues.openedition.org/journals/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?openedition\\.org\\/([1-9]\\d*)"
+        "pattern": "https?:\\/\\/(?:www\\.)?/catalogues.openedition\\.org\\/([1-9]\\d*)"
       }
     ],
     "propertyLabel": "OpenEdition journal ID",
@@ -26409,7 +26409,6 @@
   },
   {
     "property": "P4905",
-    "urlFormatter": "https://kmska.be/collection/work/id/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/kmska\\.be\\/collection\\/work\\/(?:id|data)\\/([1-9][\\d_]*)"
@@ -37781,12 +37780,13 @@
   },
   {
     "property": "P6677",
+    "urlFormatter": "https://authors.openedition.org/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/books\\.openedition\\.org\\/author\\?name=([- \\w]+)"
+        "pattern": "https:\\/\\/authors\\.openedition\\.org\\/"
       }
     ],
-    "propertyLabel": "OpenEdition Books author ID",
+    "propertyLabel": "OpenEdition author ID",
     "propertyDescription": "identifier for an author on OpenEdition"
   },
   {
@@ -48427,7 +48427,7 @@
     ],
     "propertyLabel": "OSM Name Suggestion Index ID",
     "propertyDescription": "identifier for a brand/operator in OpenStreetMap’s Name Suggestion Index",
-    "propertyAltLabel": "name-suggestion-index ID, name-suggestion-index identifier, NSI ID, OSM Name Suggestion Index identifier, OSMnsi ID"
+    "propertyAltLabel": "name-suggestion-index ID, name-suggestion-index identifier, NSI ID, OSM Name Suggestion Index identifier, OSMnsi ID, OpenStreetMap Name Suggestion Index ID"
   },
   {
     "property": "P8254",
@@ -54078,7 +54078,7 @@
   },
   {
     "property": "P9232",
-    "urlFormatter": "https://oa.anu.edu.au/obituary/$1",
+    "urlFormatter": "https://peopleaustralia.anu.edu.au/biography/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/oa\\.anu\\.edu\\.au\\/obituary\\/([a-z][-a-z]+-\\d+)"
@@ -62057,7 +62057,7 @@
     ],
     "propertyLabel": "LDT@Library Authority ID",
     "propertyDescription": "identifier for personal name authorities in LDT @ Library",
-    "propertyAltLabel": "LDT@Library Authority ID, ld.ncl.edu.tw Authority ID, Linked Open Data Taiwan@Library Authority ID"
+    "propertyAltLabel": "ld.ncl.edu.tw Authority ID, LDT@Library Authority ID, Linked Open Data Taiwan@Library Authority ID"
   },
   {
     "property": "P10490",
@@ -65934,10 +65934,13 @@
   },
   {
     "property": "P11282",
-    "urlFormatter": "https://www.parliament.go.tz/administrations/$1",
+    "urlFormatter": "https://www.parliament.go.tz/member/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?parliament\\.go\\.tz\\/administrations\\/(\\d+)"
+      },
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?parliament\\.go\\.tz\\/member\\/(\\d+)"
       }
     ],
     "propertyLabel": "Tanzania Parliament member ID",
@@ -66805,10 +66808,10 @@
   },
   {
     "property": "P11471",
-    "urlFormatter": "https://wikirate.org/~$1",
+    "urlFormatter": "https://wikirate.org/company/$1/",
     "urlPatterns": [
       {
-        "pattern": "https:\\/\\/wikirate\\.org\\/\\~(\\d+)"
+        "pattern": "https:\\/\\/wikirate\\.org\\/company\\/(\\d+)"
       }
     ],
     "propertyLabel": "Wikirate Company ID",
@@ -80035,8 +80038,9 @@
         "pattern": "https?:\\/\\/(?:www\\.)?untappd\\.com\\/(?:beer\\/|b\\/[\\w-]+\\/)(\\d+)"
       }
     ],
-    "propertyLabel": "Untappd beer ID",
-    "propertyDescription": "numerical identifier for a beer in the Untappd database"
+    "propertyLabel": "Untappd drink ID",
+    "propertyDescription": "numerical identifier for a drink in the Untappd database",
+    "propertyAltLabel": "Untappd beer ID"
   },
   {
     "property": "P13427",
@@ -81711,6 +81715,9 @@
         "pattern": "https:\\/\\/map\\.opensky-network\\.org\\/\\?icao=([0-9A-Fa-f]{6}$)"
       },
       {
+        "pattern": "https:\\/\\/www\\.airnavradar\\.com\\/data\\/mode-s\\/([0-9A-Fa-f]{6}$)"
+      },
+      {
         "pattern": "https:\\/\\/www\\.planespotters\\.net\\/hex\\/([0-9A-Fa-f]{6}$)"
       }
     ],
@@ -82927,7 +82934,8 @@
       }
     ],
     "propertyLabel": "MEMO ID",
-    "propertyDescription": "identifier for a memorial (plaque, cippus, monument, Stolperstein, grave) in MEMO, the database of the National Association of Italian Partisans (ANPI)"
+    "propertyDescription": "identifier for a memorial (plaque, cippus, monument, Stolperstein, grave) in MEMO, the database of the National Association of Italian Partisans (ANPI)",
+    "propertyAltLabel": "MEMO identifier"
   },
   {
     "property": "P15018",
@@ -83008,5 +83016,61 @@
     ],
     "propertyLabel": "National Film Archive Library ID",
     "propertyDescription": "Identifier for the National Film Archive Library, the National Archives of the Czech Republic for film heritage"
+  },
+  {
+    "property": "P15077",
+    "urlFormatter": "https://wbarchitectures.be/fr/node/$1",
+    "urlPatterns": [
+      {
+        "pattern": "http:\\/\\/wbarchitectures\\.be\\/fr\\/node\\/([1-9]\\d*)"
+      }
+    ],
+    "propertyLabel": "Wallonie-Bruxelles Architectures project ID",
+    "propertyDescription": "identifier for a project entry in the online database of Wallonie-Bruxelles Architectures",
+    "propertyAltLabel": "WBA project ID, WBArchitectures project ID"
+  },
+  {
+    "property": "P15079",
+    "urlFormatter": "https://www.zikaron.tourolib.org/town/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?zikaron\\.tourolib\\.org\\/town\\/([1-9]\\d{4,6})"
+      }
+    ],
+    "propertyLabel": "Project Zikaron place ID",
+    "propertyDescription": "identifier for a place (town, region, country, camp or ghetto) in Project Zikaron, the Touro University information portal for the local history of Jewish communities worldwide"
+  },
+  {
+    "property": "P15086",
+    "urlFormatter": "https://gayeroticvideoindex.com/company/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?gayeroticvideoindex\\.com\\/company\\/(\\d+)"
+      }
+    ],
+    "propertyLabel": "Gay Erotic Video Index company ID",
+    "propertyDescription": "identifier for a company in the Gay Erotic Video Index"
+  },
+  {
+    "property": "P15095",
+    "urlFormatter": "https://anilist.co/studio/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/anilist\\.co\\/studio\\/(\\d*)"
+      }
+    ],
+    "propertyLabel": "AniList studio ID",
+    "propertyDescription": "Identifier for AniList.co studios"
+  },
+  {
+    "property": "P15096",
+    "urlFormatter": "https://aaf.dafbeirut.org/id/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/aaf\\.dafbeirut\\.org\\/id\\/(DAF-[A-Z]-\\d{6})"
+      }
+    ],
+    "propertyLabel": "Arab Art Authority File ID",
+    "propertyDescription": "identifier for a person, organization or art group in the Arab Art Authority File, maintained by the Dalloul Art Foundation"
   }
 ]
