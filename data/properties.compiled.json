@@ -4846,7 +4846,7 @@
   },
   {
     "property": "P1702",
-    "propertyLabel": "DGPC ID",
+    "propertyLabel": "Património Cultural (Ulysses) ID",
     "urlFormatter": "https://imovel2.patrimoniocultural.gov.pt/detalhes.php?code=$1",
     "urlPatterns": [
       {
@@ -7866,7 +7866,7 @@
   {
     "property": "P2428",
     "propertyLabel": "RePEc Short-ID",
-    "urlFormatter": "https://authors.repec.org/pro/$1",
+    "urlFormatter": "https://econpapers.repec.org/RAS/$1.htm",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/authors\\.repec\\.org\\/pro\\/(p[a-z]{2}[1-9]\\d{0,4})"
@@ -13364,10 +13364,10 @@
   {
     "property": "P3470",
     "propertyLabel": "Woodland Trust wood ID",
-    "urlFormatter": "https://www.woodlandtrust.org.uk/visiting-woods/wood/$1/",
+    "urlFormatter": "https://www.woodlandtrust.org.uk/visiting-woods/woods/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?woodlandtrust\\.org\\.uk\\/visiting-woods\\/wood\\/([0-9]+/[a-z\\-]+)\\/"
+        "pattern": "https?:\\/\\/(?:www\\.)?woodlandtrust\\.org\\.uk\\/visiting-woods\\/woods\\/([0-9a-z\\-]+)"
       }
     ]
   },
@@ -17761,7 +17761,10 @@
     "urlFormatter": "https://heritagedata.maps.arcgis.com/apps/webappviewer/index.html?id=0c9eb9575b544081b0d296436d8f60f8&query=18a4bc9c428-layer-10%2CREG_NO%2C$1",
     "urlPatterns": [
       {
-        "pattern": "https:\\/\\/heritagedata.maps.arcgis.com\\/apps\\/webappviewer\\/index.html?id=0c9eb9575b544081b0d296436d8f60f8&query=18a4bc9c428-layer-10%2CREG_NO%2C([1-9]\\d*)"
+        "pattern": "https:\\/\\/heritagedata\\.maps\\.arcgis\\.com\\/apps\\/webappviewer\\/index\\.html\\?id=.+&query=.+%2CREG_NO%2C([1-9]\\d*)"
+      },
+      {
+        "pattern": "https:\\/\\/www\\.buildingsofireland\\.ie\\/buildings-search\\/building\\/(\\d+)\\/"
       }
     ]
   },
@@ -21592,6 +21595,7 @@
   {
     "property": "P4708",
     "propertyLabel": "VOGRIPA ID",
+    "urlFormatter": "https://vogripa.org/searchVOGRIPA.cfc?method=detail&id=$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/www2\\.bgs\\.ac\\.uk\\/vogripa\\/searchVOGRIPA\\.cfc\\?method=detail&id=([1-9]\\d+)"
@@ -25105,8 +25109,11 @@
   {
     "property": "P5332",
     "propertyLabel": "OpenDOAR ID",
-    "urlFormatter": "https://v2.sherpa.ac.uk/id/repository/$1",
+    "urlFormatter": "https://opendoar.ac.uk/$1",
     "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/opendoar.\\ac.\\uk\\/id\\/repository\\/([1-9]\\d*)"
+      },
       {
         "pattern": "https?:\\/\\/v2\\.sherpa\\.ac\\.uk\\/id\\/repository\\/([1-9]\\d*)"
       }
@@ -29452,7 +29459,7 @@
   {
     "property": "P6055",
     "propertyLabel": "Mantodea Species File ID",
-    "urlFormatter": "http://mantodea.speciesfile.org/Common/basic/Taxa.aspx?TaxonNameID=$1",
+    "urlFormatter": "http://mantodea.archive.speciesfile.org/Common/basic/Taxa.aspx?TaxonNameID=$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/mantodea\\.speciesfile\\.org\\/Common\\/basic\\/Taxa\\.aspx\\?TaxonNameID=([1-9]\\d*)"
@@ -32659,16 +32666,6 @@
     ]
   },
   {
-    "property": "P6640",
-    "propertyLabel": "JRC Names ID",
-    "urlFormatter": "https://emm.newsbrief.eu/NewsBrief/entityedition/en/$1.html",
-    "urlPatterns": [
-      {
-        "pattern": "https?:\\/\\/emm\\.newsbrief\\.eu\\/NewsBrief\\/entityedition\\/en\\/(\\d+)\\.html"
-      }
-    ]
-  },
-  {
     "property": "P6641",
     "propertyLabel": "Zomato ID",
     "urlFormatter": "https://www.zomato.com/$1",
@@ -32864,7 +32861,7 @@
     "urlFormatter": "https://authors.openedition.org/$1",
     "urlPatterns": [
       {
-        "pattern": "https:\\/\\/authors\\.openedition\\.org\\/"
+        "pattern": "https:\\/\\/authors\\.openedition\\.org\\/([0-9]\\d*)"
       }
     ]
   },
@@ -49086,10 +49083,10 @@
   {
     "property": "P9558",
     "propertyLabel": "Badok ID",
-    "urlFormatter": "https://www.badok.eus/euskal-musika/$1",
+    "urlFormatter": "https://www.musikaberria.eus/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?badok\\.eus\\/euskal-musika\\/([a-z0-9-]+(\\/[a-z0-9-]+)?)"
+        "pattern": "https?:\\/\\/(www\\.)?badok\\.eus\\/euskal-musika\\/([a-z0-9-]+(\\/[a-z0-9-]+)?)"
       }
     ]
   },
@@ -52181,7 +52178,7 @@
     "urlFormatter": "https://katalog.arthistoricum.net/id/$1",
     "urlPatterns": [
       {
-        "pattern": "https:\\/\\/katalog\\.arthistoricum\\.net\\/id\\/([0-9A-Za-z\\-]+)"
+        "pattern": "https:\\/\\/katalog\\.arthistoricum\\.net\\/id\\/([0-9A-Za-z\\-\\_]+)"
       }
     ]
   },
@@ -72196,6 +72193,36 @@
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/aaf\\.dafbeirut\\.org\\/id\\/(DAF-[A-Z]-\\d{6})"
+      }
+    ]
+  },
+  {
+    "property": "P15109",
+    "propertyLabel": "Hungarian Cave Register ID",
+    "urlFormatter": "https://termeszetvedelem.hu/talalati-oldal/?type=orszagos-barlangnyilvantartas&id=$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?://termeszetvedelem\\.hu/talalati-oldal/\\?type=orszagos-barlangnyilvantartas&id=(\\d{4}-\\d+)"
+      }
+    ]
+  },
+  {
+    "property": "P15117",
+    "propertyLabel": "Lideranças Políticas NEAMP organization ID",
+    "urlFormatter": "https://neamp.pucsp.br/organizacoes/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?neamp\\.pucsp\\.br\\/organizacoes\\/([a-z0-9]+(?:-[a-z0-9]+)*)"
+      }
+    ]
+  },
+  {
+    "property": "P15118",
+    "propertyLabel": "Lideranças Políticas NEAMP person ID",
+    "urlFormatter": "https://neamp.pucsp.br/liderancas/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?neamp\\.pucsp\\.br\\/liderancas\\/([a-z0-9]+(?:-[a-z0-9]+)*)"
       }
     ]
   }

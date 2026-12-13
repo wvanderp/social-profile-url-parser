@@ -5567,9 +5567,9 @@
         "pattern": "https?:\\/\\/(?:www\\.)?patrimoniocultural\\.pt\\/pt\\/patrimonio\\/patrimonio-imovel\\/pesquisa-do-patrimonio\\/classificado-ou-em-vias-de-classificacao\\/geral\\/view\\/(\\d+)"
       }
     ],
-    "propertyLabel": "DGPC ID",
-    "propertyDescription": "identifier in the DGPC (Directorate General of Cultural Heritage) database of heritage sites in Portugal",
-    "propertyAltLabel": "DGPC identifier, IGESPAR ID"
+    "propertyLabel": "Património Cultural (Ulysses) ID",
+    "propertyDescription": "identifier for a Portuguese immovable heritage record in the Ulysses database of Património Cultural, I.P.",
+    "propertyAltLabel": "DGPC ID, DGPC identifier, IGESPAR ID, PCI ID, Ulysses ID"
   },
   {
     "property": "P1707",
@@ -9066,7 +9066,7 @@
   },
   {
     "property": "P2428",
-    "urlFormatter": "https://authors.repec.org/pro/$1",
+    "urlFormatter": "https://econpapers.repec.org/RAS/$1.htm",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/authors\\.repec\\.org\\/pro\\/(p[a-z]{2}[1-9]\\d{0,4})"
@@ -15438,10 +15438,10 @@
   },
   {
     "property": "P3470",
-    "urlFormatter": "https://www.woodlandtrust.org.uk/visiting-woods/wood/$1/",
+    "urlFormatter": "https://www.woodlandtrust.org.uk/visiting-woods/woods/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?woodlandtrust\\.org\\.uk\\/visiting-woods\\/wood\\/([0-9]+/[a-z\\-]+)\\/"
+        "pattern": "https?:\\/\\/(?:www\\.)?woodlandtrust\\.org\\.uk\\/visiting-woods\\/woods\\/([0-9a-z\\-]+)"
       }
     ],
     "propertyLabel": "Woodland Trust wood ID",
@@ -20492,7 +20492,10 @@
     "urlFormatter": "https://heritagedata.maps.arcgis.com/apps/webappviewer/index.html?id=0c9eb9575b544081b0d296436d8f60f8&query=18a4bc9c428-layer-10%2CREG_NO%2C$1",
     "urlPatterns": [
       {
-        "pattern": "https:\\/\\/heritagedata.maps.arcgis.com\\/apps\\/webappviewer\\/index.html?id=0c9eb9575b544081b0d296436d8f60f8&query=18a4bc9c428-layer-10%2CREG_NO%2C([1-9]\\d*)"
+        "pattern": "https:\\/\\/heritagedata\\.maps\\.arcgis\\.com\\/apps\\/webappviewer\\/index\\.html\\?id=.+&query=.+%2CREG_NO%2C([1-9]\\d*)"
+      },
+      {
+        "pattern": "https:\\/\\/www\\.buildingsofireland\\.ie\\/buildings-search\\/building\\/(\\d+)\\/"
       }
     ],
     "propertyLabel": "Irish National Inventory of Architectural Heritage ID",
@@ -24887,6 +24890,7 @@
   },
   {
     "property": "P4708",
+    "urlFormatter": "https://vogripa.org/searchVOGRIPA.cfc?method=detail&id=$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/www2\\.bgs\\.ac\\.uk\\/vogripa\\/searchVOGRIPA\\.cfc\\?method=detail&id=([1-9]\\d+)"
@@ -28924,8 +28928,11 @@
   },
   {
     "property": "P5332",
-    "urlFormatter": "https://v2.sherpa.ac.uk/id/repository/$1",
+    "urlFormatter": "https://opendoar.ac.uk/$1",
     "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/opendoar.\\ac.\\uk\\/id\\/repository\\/([1-9]\\d*)"
+      },
       {
         "pattern": "https?:\\/\\/v2\\.sherpa\\.ac\\.uk\\/id\\/repository\\/([1-9]\\d*)"
       }
@@ -33879,7 +33886,7 @@
   },
   {
     "property": "P6055",
-    "urlFormatter": "http://mantodea.speciesfile.org/Common/basic/Taxa.aspx?TaxonNameID=$1",
+    "urlFormatter": "http://mantodea.archive.speciesfile.org/Common/basic/Taxa.aspx?TaxonNameID=$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/mantodea\\.speciesfile\\.org\\/Common\\/basic\\/Taxa\\.aspx\\?TaxonNameID=([1-9]\\d*)"
@@ -35061,8 +35068,7 @@
       }
     ],
     "propertyLabel": "Genius ID",
-    "propertyDescription": "Fusion-accidental-magic-and-lyrics",
-    "propertyAltLabel": "Magic Land"
+    "propertyDescription": "identifier for a song, musical composition, written work, discography, list and other on Genius"
   },
   {
     "property": "P6219",
@@ -37551,18 +37557,6 @@
     "propertyAltLabel": "Archives of Women Artists, Research and Exhibitions ID"
   },
   {
-    "property": "P6640",
-    "urlFormatter": "https://emm.newsbrief.eu/NewsBrief/entityedition/en/$1.html",
-    "urlPatterns": [
-      {
-        "pattern": "https?:\\/\\/emm\\.newsbrief\\.eu\\/NewsBrief\\/entityedition\\/en\\/(\\d+)\\.html"
-      }
-    ],
-    "propertyLabel": "JRC Names ID",
-    "propertyDescription": "ID in the \"Joint Research Centre\" (JRC) Names gazetteer, which provides spelling variants and \"Europe Media Monitor\" (EMM) information about the entity (220k news items per day)",
-    "propertyAltLabel": "JRCN"
-  },
-  {
     "property": "P6641",
     "urlFormatter": "https://www.zomato.com/$1",
     "urlPatterns": [
@@ -37783,7 +37777,7 @@
     "urlFormatter": "https://authors.openedition.org/$1",
     "urlPatterns": [
       {
-        "pattern": "https:\\/\\/authors\\.openedition\\.org\\/"
+        "pattern": "https:\\/\\/authors\\.openedition\\.org\\/([0-9]\\d*)"
       }
     ],
     "propertyLabel": "OpenEdition author ID",
@@ -44068,7 +44062,7 @@
     ],
     "propertyLabel": "WeChat ID",
     "propertyDescription": "account identifier of this item on WeChat/Weixin Official Account Platform",
-    "propertyAltLabel": "WeChat Official Account, WeChat public account, Weixin ID, WeiXin ID, Weixin identifier, WeiXin identifier"
+    "propertyAltLabel": "WeChat Official Account, WeChat public account, Weixin ID, WeiXin ID, Weixin identifier, WeiXin identifier, WeChat Service Account"
   },
   {
     "property": "P7651",
@@ -47149,8 +47143,8 @@
       }
     ],
     "propertyLabel": "Amazon Prime Video ID",
-    "propertyDescription": "identifier for a video in Amazon Prime Video (US)",
-    "propertyAltLabel": "Amazon.com Prime Video ID, Prime Video ID, primevideo.com ID"
+    "propertyDescription": "identifier for a video in Amazon Prime Video (US) on Amazon's website (amazon.com)",
+    "propertyAltLabel": "Amazon.com Prime Video ID, Prime Video ID"
   },
   {
     "property": "P8059",
@@ -56450,10 +56444,10 @@
   },
   {
     "property": "P9558",
-    "urlFormatter": "https://www.badok.eus/euskal-musika/$1",
+    "urlFormatter": "https://www.musikaberria.eus/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?badok\\.eus\\/euskal-musika\\/([a-z0-9-]+(\\/[a-z0-9-]+)?)"
+        "pattern": "https?:\\/\\/(www\\.)?badok\\.eus\\/euskal-musika\\/([a-z0-9-]+(\\/[a-z0-9-]+)?)"
       }
     ],
     "propertyLabel": "Badok ID",
@@ -60067,7 +60061,7 @@
     "urlFormatter": "https://katalog.arthistoricum.net/id/$1",
     "urlPatterns": [
       {
-        "pattern": "https:\\/\\/katalog\\.arthistoricum\\.net\\/id\\/([0-9A-Za-z\\-]+)"
+        "pattern": "https:\\/\\/katalog\\.arthistoricum\\.net\\/id\\/([0-9A-Za-z\\-\\_]+)"
       }
     ],
     "propertyLabel": "Catalog of arthistoricum.net ID",
@@ -80484,8 +80478,7 @@
       }
     ],
     "propertyLabel": "UK Parliament bill ID",
-    "propertyDescription": "identifier for a bill or act on parliament.uk",
-    "propertyAltLabel": "parliament.uk bill ID, bills.parliament.uk id"
+    "propertyDescription": "identifier for a bill or act on parliament.uk"
   },
   {
     "property": "P13628",
@@ -82764,7 +82757,7 @@
     ],
     "propertyLabel": "UkrBIN ID",
     "propertyDescription": "identifier for a taxon in the Ukrainian Biodiversity Information Network database",
-    "propertyAltLabel": "UkrBIN taxon ID, UkrBIN species ID, UkrBIN taxon identifier"
+    "propertyAltLabel": "UkrBIN species ID, UkrBIN taxon ID, UkrBIN taxon identifier"
   },
   {
     "property": "P14883",
@@ -83049,7 +83042,8 @@
       }
     ],
     "propertyLabel": "Gay Erotic Video Index company ID",
-    "propertyDescription": "identifier for a company in the Gay Erotic Video Index"
+    "propertyDescription": "identifier for a company in the Gay Erotic Video Index",
+    "propertyAltLabel": "GEVI company ID"
   },
   {
     "property": "P15095",
@@ -83072,5 +83066,40 @@
     ],
     "propertyLabel": "Arab Art Authority File ID",
     "propertyDescription": "identifier for a person, organization or art group in the Arab Art Authority File, maintained by the Dalloul Art Foundation"
+  },
+  {
+    "property": "P15109",
+    "urlFormatter": "https://termeszetvedelem.hu/talalati-oldal/?type=orszagos-barlangnyilvantartas&id=$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?://termeszetvedelem\\.hu/talalati-oldal/\\?type=orszagos-barlangnyilvantartas&id=(\\d{4}-\\d+)"
+      }
+    ],
+    "propertyLabel": "Hungarian Cave Register ID",
+    "propertyDescription": "cadastral number of a cave in the National Cave Register of Hungary, maintained by the Hungarian state nature conservation authority"
+  },
+  {
+    "property": "P15117",
+    "urlFormatter": "https://neamp.pucsp.br/organizacoes/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?neamp\\.pucsp\\.br\\/organizacoes\\/([a-z0-9]+(?:-[a-z0-9]+)*)"
+      }
+    ],
+    "propertyLabel": "Lideranças Políticas NEAMP organization ID",
+    "propertyDescription": "identifier for an organization in the Lideranças Políticas database of the Núcleo de Estudos em Arte, Mídia e Política (NEAMP) at PUC-SP",
+    "propertyAltLabel": "NEAMP organization ID"
+  },
+  {
+    "property": "P15118",
+    "urlFormatter": "https://neamp.pucsp.br/liderancas/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?neamp\\.pucsp\\.br\\/liderancas\\/([a-z0-9]+(?:-[a-z0-9]+)*)"
+      }
+    ],
+    "propertyLabel": "Lideranças Políticas NEAMP person ID",
+    "propertyDescription": "identifier for a person in the Lideranças Políticas database of the Núcleo de Estudos em Arte, Mídia e Política (NEAMP) at PUC-SP",
+    "propertyAltLabel": "NEAMP leader ID, NEAMP person ID"
   }
 ]
