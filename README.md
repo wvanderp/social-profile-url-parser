@@ -23,7 +23,7 @@ console.log(results);
 // [
 //   {
 //     propertyId: 'P2002',
-//     name: 'X (Twitter) username',
+//     name: 'X username',
 //     url: 'https://twitter.com/jack',
 //     identifier: 'jack',
 //     groups: ['jack'],
@@ -125,7 +125,7 @@ Example:
 import { parse } from "social-profile-url-parser";
 
 const result = parse("See https://twitter.com/jack for details");
-// [{ propertyId: 'P2002', name: 'X (Twitter) username', url: 'https://twitter.com/jack', identifier: 'jack', groups: ['jack'], urlFormatter: 'https://x.com/$1', formattedUrl: 'https://x.com/jack' }]
+// [{ propertyId: 'P2002', name: 'X username', url: 'https://twitter.com/jack', identifier: 'jack', groups: ['jack'], urlFormatter: 'https://x.com/$1', formattedUrl: 'https://x.com/jack' }]
 ```
 
 ### `formatUrl(propertyId: string, identifier: string): string | undefined`

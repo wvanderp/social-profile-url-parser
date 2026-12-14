@@ -4,7 +4,7 @@
         "expected": [
             {
                 "propertyId": "P2002",
-                "name": "X (Twitter) username",
+                "name": "X username",
                 "url": "https://twitter.com/SlackHQ",
                 "identifier": "SlackHQ"
             }
@@ -15,7 +15,7 @@
         "expected": [
             {
                 "propertyId": "P2002",
-                "name": "X (Twitter) username",
+                "name": "X username",
                 "url": "https://twitter.com/SlackLoveTweets",
                 "identifier": "SlackLoveTweets"
             }
@@ -26,7 +26,7 @@
         "expected": [
             {
                 "propertyId": "P2002",
-                "name": "X (Twitter) username",
+                "name": "X username",
                 "url": "https://mobile.twitter.com/mobiletwitter",
                 "identifier": "mobiletwitter"
             }
@@ -37,7 +37,7 @@
         "expected": [
             {
                 "propertyId": "P2002",
-                "name": "X (Twitter) username",
+                "name": "X username",
                 "url": "https://x.com/SlackLoveTweets",
                 "identifier": "SlackLoveTweets"
             }
@@ -48,7 +48,7 @@
         "expected": [
             {
                 "propertyId": "P2002",
-                "name": "X (Twitter) username",
+                "name": "X username",
                 "url": "https://x.com/elonmusk",
                 "identifier": "elonmusk"
             }

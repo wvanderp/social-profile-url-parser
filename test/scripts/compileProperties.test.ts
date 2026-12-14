@@ -10,13 +10,13 @@ describe('compileProperties', () => {
         expect(compileProperties([{
             property: 'P2002',
             urlPatterns: [{ pattern: String.raw`https?:\/\/twitter\.com\/(\w+)` }],
-            propertyLabel: 'X (Twitter) username',
+            propertyLabel: 'X username',
             propertyDescription: 'this item\'s username on X',
             propertyAltLabel: 'Twitter username, X username',
             urlFormatter: 'https://x.com/$1',
         }])).toStrictEqual([{
             property: 'P2002',
-            propertyLabel: 'X (Twitter) username',
+            propertyLabel: 'X username',
             urlFormatter: 'https://x.com/$1',
             urlPatterns: [{ pattern: String.raw`https?:\/\/twitter\.com\/(\w+)` }],
         }]);

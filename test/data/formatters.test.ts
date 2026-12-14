@@ -18,7 +18,7 @@ describe('Wikidata URL formatters', () => {
         expect(formatUrl('P2002', 'jack')).toBe('https://x.com/jack');
         expect(parse('https://twitter.com/jack')).toEqual([{
             propertyId: 'P2002',
-            name: 'X (Twitter) username',
+            name: 'X username',
             url: 'https://twitter.com/jack',
             identifier: 'jack',
             groups: ['jack'],
