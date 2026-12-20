@@ -1,7 +1,7 @@
 [
   {
     "property": "P212",
-    "propertyLabel": "ISBN-13",
+    "propertyLabel": "P212",
     "urlFormatter": "https://www.wikidata.org/wiki/Special:BookSources/$1",
     "urlPatterns": [
       {
@@ -2925,7 +2925,7 @@
   {
     "property": "P1146",
     "propertyLabel": "World Athletics athlete ID",
-    "urlFormatter": "https://worldathletics.org/athletes/-/$1",
+    "urlFormatter": "https://worldathletics.org/athletes/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?worldathletics\\.org\\/athletes\\/[^\\/]\\/(?:[^?\\/]+-)?0*(\\d+)"
@@ -9706,10 +9706,10 @@
   {
     "property": "P2783",
     "propertyLabel": "Danish listed buildings case ID",
-    "urlFormatter": "https://www.kulturarv.dk/fbb/sagvis.pub?sag=$1",
+    "urlFormatter": "https://kulturarv.slks.dk/sager/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?kulturarv\\.dk\\/fbb\\/sagvis\\.pub\\?sag=([1-9]\\d*)"
+        "pattern": "https?:\\/\\/kulturarv\\.slks\\.dk\\/sager\\/([1-9]\\d*)"
       }
     ]
   },
@@ -11018,7 +11018,7 @@
   {
     "property": "P3060",
     "propertyLabel": "ButMoth ID",
-    "urlFormatter": "https://data.nhm.ac.uk/dataset/buttmoth/resource/c1727662-2d1e-426f-818c-d144552a747c?q=$1+&view_id=3ae940ca-69b8-430b-9cb8-8b509cac5289&field=Author&value=",
+    "urlFormatter": "https://data.nhm.ac.uk/dataset/buttmoth/resource/c1727662-2d1e-426f-818c-d144552a747c/record/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/data\\.nhm\\.ac\\.uk\\/dataset\\/buttmoth\\/resource\\/c1727662-2d1e-426f-818c-d144552a747c\\?q=([1-9]\\d{0,4}\\.0)\\+&view_id=3ae940ca-69b8-430b-9cb8-8b509cac5289&field=Author&value="
@@ -17883,7 +17883,7 @@
   },
   {
     "property": "P4111",
-    "propertyLabel": "danskefilm TV Christmas calendar",
+    "propertyLabel": "danskefilm TV Christmas calendar ID",
     "urlFormatter": "https://www.danskefilm.dk/julekalender.php?id=$1",
     "urlPatterns": [
       {
@@ -18134,6 +18134,7 @@
   {
     "property": "P4157",
     "propertyLabel": "MEG ID",
+    "urlFormatter": "https://collections.geneve.ch/meg/catalogue/musinfo_public.php?id=$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?ville-ge\\.ch\\/meg\\/musinfo_public\\.php\\?id=([A-Z]?\\d+)"
@@ -18269,7 +18270,7 @@
   {
     "property": "P4175",
     "propertyLabel": "Patreon ID",
-    "urlFormatter": "https://www.patreon.com/$1",
+    "urlFormatter": "https://www.patreon.com/cw/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?patreon\\.com\\/(?!c\\/|apps|themes|login|product|create|sitemap|policy|press|explore|posts|bePatron|cw)([^\\s\\/?]+)"
@@ -22096,7 +22097,7 @@
   {
     "property": "P4782",
     "propertyLabel": "Movieplayer person ID",
-    "urlFormatter": "https://movieplayer.it/personaggi/wd_$1/",
+    "urlFormatter": "https://movieplayer.it/personaggi/-_$1/",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/movieplayer\\.it\\/personaggi\\/[\\w\\-]+_([1-9]\\d*)\\/"
@@ -22106,7 +22107,7 @@
   {
     "property": "P4783",
     "propertyLabel": "Movieplayer film ID",
-    "urlFormatter": "https://movieplayer.it/film/wd_$1/",
+    "urlFormatter": "https://movieplayer.it/film/-_$1/",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/movieplayer\\.it\\/film\\/[\\w\\-]+_([1-9]\\d*)\\/"
@@ -22116,7 +22117,7 @@
   {
     "property": "P4784",
     "propertyLabel": "Movieplayer TV-series ID",
-    "urlFormatter": "https://movieplayer.it/serietv/wd_$1/",
+    "urlFormatter": "https://movieplayer.it/serietv/-_$1/",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?movieplayer\\.it\\/serietv\\/[\\w\\-]+_([1-9]\\d*(?:\\/stagione-\\d+)?)"
@@ -31815,7 +31816,7 @@
   },
   {
     "property": "P6474",
-    "propertyLabel": "Swiss Films ID",
+    "propertyLabel": "Swiss Films film ID",
     "urlFormatter": "https://www.swissfilms.ch/de/film_search/filmdetails/-/id_film/$1",
     "urlPatterns": [
       {
@@ -36290,6 +36291,7 @@
   {
     "property": "P7317",
     "propertyLabel": "iHeart artist ID",
+    "urlFormatter": "https://www.iheart.com/artist/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?iheart\\.com\\/artist\\/[^\\/]+-(\\d+)\\/?(?:#.+)"
@@ -38579,8 +38581,7 @@
   },
   {
     "property": "P7700",
-    "propertyLabel": "Slovak National Library (VIAF) ID",
-    "urlFormatter": "https://viaf.org/processed/SKMASNL|$1",
+    "propertyLabel": "Slovak National Library ID (obsolete)",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/viaf\\.org\\/processed\\/SKMASNL\\|(vtls\\d{9})"
@@ -62855,7 +62856,7 @@
   {
     "property": "P12282",
     "propertyLabel": "Deutsche Bahn station number",
-    "urlFormatter": "https://www.bahnhof.de/en/id/$1",
+    "urlFormatter": "https://db.info/en/id/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?bahnhof\\.de\\/downloads\\/(?:replacement-service-maps|station-plans)\\/(\\d+)\\.pdf"
@@ -67509,10 +67510,10 @@
   {
     "property": "P13119",
     "propertyLabel": "Taiwan Railways (TR) station number",
-    "urlFormatter": "https://tip.railway.gov.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/$1",
+    "urlFormatter": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/tip\\.railway\\.gov\\.tw\\/tra-tip-web\\/tip\\/tip00H\\/tipH41\\/viewStaInfo\\/([0-9]\\d*)"
+        "pattern": "https?:\\/\\/www\\.trc\\.com\\.tw\\/tra-tip-web\\/tip\\/tip00H\\/tipH41\\/viewStaInfo\\/([0-9]\\d*)"
       }
     ]
   },
@@ -70131,6 +70132,16 @@
     ]
   },
   {
+    "property": "P13730",
+    "propertyLabel": "Swiss Films person ID",
+    "urlFormatter": "https://www.swissfilms.ch/de/person/-/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?swissfilms\\.ch\\/de\\/person\\/[^\\/]+\\/(([0-9a-f]{4})(?1){7})"
+      }
+    ]
+  },
+  {
     "property": "P13734",
     "propertyLabel": "EASIN ID",
     "urlFormatter": "https://easin.jrc.ec.europa.eu/spexplorer/species/factsheet/$1",
@@ -72077,6 +72088,20 @@
     ]
   },
   {
+    "property": "P15014",
+    "propertyLabel": "Baidu Baike ID",
+    "urlFormatter": "https://baike.baidu.com/item/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/baike\\.baidu\\.com\\/item\\/([^\\/]+\\/\\d+)"
+      },
+      {
+        "pattern": "https?:\\/\\/baike\\.baidu\\.com\\/p\\/history\\?lemmaTitle=([^\\/&]+)&lemmaId=(\\d+)",
+        "replacement": "\\1/\\2"
+      }
+    ]
+  },
+  {
     "property": "P15018",
     "propertyLabel": "VSCO username",
     "urlFormatter": "https://vsco.co/$1",
@@ -72223,6 +72248,16 @@
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?neamp\\.pucsp\\.br\\/liderancas\\/([a-z0-9]+(?:-[a-z0-9]+)*)"
+      }
+    ]
+  },
+  {
+    "property": "P15132",
+    "propertyLabel": "Dictionary of the Serbo-Croatian Literary Language entry ID",
+    "urlFormatter": "https://www.srpskirecnik.com/odrednica/_/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?://(?:www\\.)?srpskirecnik\\.com/odrednica/[^/?#]+/([0-9a-f]{24})/?(?:[?#].*)?"
       }
     ]
   }

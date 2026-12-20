@@ -49,8 +49,8 @@
         "pattern": "https?:\\/\\/isbnsearch\\.org\\/isbn\\/([0-9]+)"
       }
     ],
-    "propertyLabel": "ISBN-13",
-    "propertyDescription": "identifier for a book (edition), thirteen digit"
+    "propertyLabel": "P212",
+    "propertyDescription": "thirteen digit identifier for a book (edition)"
   },
   {
     "property": "P213",
@@ -1285,7 +1285,7 @@
       }
     ],
     "propertyLabel": "GNIS Feature ID",
-    "propertyDescription": "identifier for geographic objects in the United States and U.S. territories issued by the USGS. Since 2024 also used for objects in Antarctica, see also archived Property:P804",
+    "propertyDescription": "identifier for geographic objects in the United States of America and U.S. territories issued by the USGS.  Since 2024, also used for objects in Antarctica, see also archived Property:P804",
     "propertyAltLabel": "Geographic Names Information System ID, GNIS ID, USGS GNIS ID"
   },
   {
@@ -3333,7 +3333,7 @@
   },
   {
     "property": "P1146",
-    "urlFormatter": "https://worldathletics.org/athletes/-/$1",
+    "urlFormatter": "https://worldathletics.org/athletes/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?worldathletics\\.org\\/athletes\\/[^\\/]\\/(?:[^?\\/]+-)?0*(\\d+)"
@@ -11203,10 +11203,10 @@
   },
   {
     "property": "P2783",
-    "urlFormatter": "https://www.kulturarv.dk/fbb/sagvis.pub?sag=$1",
+    "urlFormatter": "https://kulturarv.slks.dk/sager/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?kulturarv\\.dk\\/fbb\\/sagvis\\.pub\\?sag=([1-9]\\d*)"
+        "pattern": "https?:\\/\\/kulturarv\\.slks\\.dk\\/sager\\/([1-9]\\d*)"
       }
     ],
     "propertyLabel": "Danish listed buildings case ID",
@@ -12723,7 +12723,7 @@
   },
   {
     "property": "P3060",
-    "urlFormatter": "https://data.nhm.ac.uk/dataset/buttmoth/resource/c1727662-2d1e-426f-818c-d144552a747c?q=$1+&view_id=3ae940ca-69b8-430b-9cb8-8b509cac5289&field=Author&value=",
+    "urlFormatter": "https://data.nhm.ac.uk/dataset/buttmoth/resource/c1727662-2d1e-426f-818c-d144552a747c/record/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/data\\.nhm\\.ac\\.uk\\/dataset\\/buttmoth\\/resource\\/c1727662-2d1e-426f-818c-d144552a747c\\?q=([1-9]\\d{0,4}\\.0)\\+&view_id=3ae940ca-69b8-430b-9cb8-8b509cac5289&field=Author&value="
@@ -20641,7 +20641,7 @@
         "pattern": "https?:\\/\\/(?:www\\.)?danskefilm\\.dk\\/julekalender\\.php\\?id=(\\d+)"
       }
     ],
-    "propertyLabel": "danskefilm TV Christmas calendar",
+    "propertyLabel": "danskefilm TV Christmas calendar ID",
     "propertyDescription": "identifier for a TV Christmas calendar in danskefilm.dk"
   },
   {
@@ -20920,6 +20920,7 @@
   },
   {
     "property": "P4157",
+    "urlFormatter": "https://collections.geneve.ch/meg/catalogue/musinfo_public.php?id=$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?ville-ge\\.ch\\/meg\\/musinfo_public\\.php\\?id=([A-Z]?\\d+)"
@@ -21075,7 +21076,7 @@
   },
   {
     "property": "P4175",
-    "urlFormatter": "https://www.patreon.com/$1",
+    "urlFormatter": "https://www.patreon.com/cw/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?patreon\\.com\\/(?!c\\/|apps|themes|login|product|create|sitemap|policy|press|explore|posts|bePatron|cw)([^\\s\\/?]+)"
@@ -25402,7 +25403,7 @@
     ],
     "propertyLabel": "Australian honours ID",
     "propertyDescription": "ID for an instance of an Australian honour being awarded to an Australian citizen",
-    "propertyAltLabel": "OzhonID"
+    "propertyAltLabel": "OzhonID, AHon ID"
   },
   {
     "property": "P4769",
@@ -25467,7 +25468,7 @@
   },
   {
     "property": "P4782",
-    "urlFormatter": "https://movieplayer.it/personaggi/wd_$1/",
+    "urlFormatter": "https://movieplayer.it/personaggi/-_$1/",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/movieplayer\\.it\\/personaggi\\/[\\w\\-]+_([1-9]\\d*)\\/"
@@ -25479,7 +25480,7 @@
   },
   {
     "property": "P4783",
-    "urlFormatter": "https://movieplayer.it/film/wd_$1/",
+    "urlFormatter": "https://movieplayer.it/film/-_$1/",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/movieplayer\\.it\\/film\\/[\\w\\-]+_([1-9]\\d*)\\/"
@@ -25491,7 +25492,7 @@
   },
   {
     "property": "P4784",
-    "urlFormatter": "https://movieplayer.it/serietv/wd_$1/",
+    "urlFormatter": "https://movieplayer.it/serietv/-_$1/",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?movieplayer\\.it\\/serietv\\/[\\w\\-]+_([1-9]\\d*(?:\\/stagione-\\d+)?)"
@@ -36580,9 +36581,9 @@
         "pattern": "https?:\\/\\/(?:www\\.)?swissfilms\\.ch\\/de\\/film_search\\/filmdetails\\/-\\/id_film\\/(\\w{32}|-?\\d+)"
       }
     ],
-    "propertyLabel": "Swiss Films ID",
+    "propertyLabel": "Swiss Films film ID",
     "propertyDescription": "identifier for a film on swissfilms.ch",
-    "propertyAltLabel": "swissfilms.ch ID"
+    "propertyAltLabel": "swissfilms.ch film ID"
   },
   {
     "property": "P6475",
@@ -39236,7 +39237,7 @@
     ],
     "propertyLabel": "NicoNicoPedia word article ID",
     "propertyDescription": "identifier for an word article in NicoNicoPedia",
-    "propertyAltLabel": "dic.nicovideo.jp ID, Niconico Pedia ID, NicoNicoPedia, NiconicoPedia ID"
+    "propertyAltLabel": "dic.nicovideo.jp word article ID, Niconico Pedia word article ID"
   },
   {
     "property": "P6903",
@@ -41717,6 +41718,7 @@
   },
   {
     "property": "P7317",
+    "urlFormatter": "https://www.iheart.com/artist/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?iheart\\.com\\/artist\\/[^\\/]+-(\\d+)\\/?(?:#.+)"
@@ -44329,13 +44331,12 @@
   },
   {
     "property": "P7700",
-    "urlFormatter": "https://viaf.org/processed/SKMASNL|$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/viaf\\.org\\/processed\\/SKMASNL\\|(vtls\\d{9})"
       }
     ],
-    "propertyLabel": "Slovak National Library (VIAF) ID",
+    "propertyLabel": "Slovak National Library ID (obsolete)",
     "propertyDescription": "authority id in Slovak National Library, a VIAF component (code SKMASNL)",
     "propertyAltLabel": "SKMASNL ID"
   },
@@ -62051,7 +62052,7 @@
     ],
     "propertyLabel": "LDT@Library Authority ID",
     "propertyDescription": "identifier for personal name authorities in LDT @ Library",
-    "propertyAltLabel": "ld.ncl.edu.tw Authority ID, LDT@Library Authority ID, Linked Open Data Taiwan@Library Authority ID"
+    "propertyAltLabel": "LDT@Library Authority ID, ld.ncl.edu.tw Authority ID, Linked Open Data Taiwan@Library Authority ID"
   },
   {
     "property": "P10490",
@@ -72349,7 +72350,7 @@
   },
   {
     "property": "P12282",
-    "urlFormatter": "https://www.bahnhof.de/en/id/$1",
+    "urlFormatter": "https://db.info/en/id/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?bahnhof\\.de\\/downloads\\/(?:replacement-service-maps|station-plans)\\/(\\d+)\\.pdf"
@@ -77686,10 +77687,10 @@
   },
   {
     "property": "P13119",
-    "urlFormatter": "https://tip.railway.gov.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/$1",
+    "urlFormatter": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/tip\\.railway\\.gov\\.tw\\/tra-tip-web\\/tip\\/tip00H\\/tipH41\\/viewStaInfo\\/([0-9]\\d*)"
+        "pattern": "https?:\\/\\/www\\.trc\\.com\\.tw\\/tra-tip-web\\/tip\\/tip00H\\/tipH41\\/viewStaInfo\\/([0-9]\\d*)"
       }
     ],
     "propertyLabel": "Taiwan Railways (TR) station number",
@@ -80695,6 +80696,18 @@
     "propertyDescription": "ID of the film or TV series season on dvdcompare.net"
   },
   {
+    "property": "P13730",
+    "urlFormatter": "https://www.swissfilms.ch/de/person/-/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?swissfilms\\.ch\\/de\\/person\\/[^\\/]+\\/(([0-9a-f]{4})(?1){7})"
+      }
+    ],
+    "propertyLabel": "Swiss Films person ID",
+    "propertyDescription": "identifier for a person in the Swiss Films database",
+    "propertyAltLabel": "swissfilm.ch person ID"
+  },
+  {
     "property": "P13734",
     "urlFormatter": "https://easin.jrc.ec.europa.eu/spexplorer/species/factsheet/$1",
     "urlPatterns": [
@@ -82757,7 +82770,7 @@
     ],
     "propertyLabel": "UkrBIN ID",
     "propertyDescription": "identifier for a taxon in the Ukrainian Biodiversity Information Network database",
-    "propertyAltLabel": "UkrBIN species ID, UkrBIN taxon ID, UkrBIN taxon identifier"
+    "propertyAltLabel": "UkrBIN taxon ID, UkrBIN species ID, UkrBIN taxon identifier"
   },
   {
     "property": "P14883",
@@ -82931,6 +82944,22 @@
     "propertyAltLabel": "MEMO identifier"
   },
   {
+    "property": "P15014",
+    "urlFormatter": "https://baike.baidu.com/item/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/baike\\.baidu\\.com\\/item\\/([^\\/]+\\/\\d+)"
+      },
+      {
+        "pattern": "https?:\\/\\/baike\\.baidu\\.com\\/p\\/history\\?lemmaTitle=([^\\/&]+)&lemmaId=(\\d+)",
+        "replacement": "\\1/\\2"
+      }
+    ],
+    "propertyLabel": "Baidu Baike ID",
+    "propertyDescription": "identifier for an article (lemma) in Baidu Baike",
+    "propertyAltLabel": "BaiduWiki ID"
+  },
+  {
     "property": "P15018",
     "urlFormatter": "https://vsco.co/$1",
     "urlPatterns": [
@@ -83031,7 +83060,8 @@
       }
     ],
     "propertyLabel": "Project Zikaron place ID",
-    "propertyDescription": "identifier for a place (town, region, country, camp or ghetto) in Project Zikaron, the Touro University information portal for the local history of Jewish communities worldwide"
+    "propertyDescription": "identifier for a place (town, region, country, camp or ghetto) in Project Zikaron, the Touro University information portal for the local history of Jewish communities worldwide",
+    "propertyAltLabel": "PZP id"
   },
   {
     "property": "P15086",
@@ -83101,5 +83131,16 @@
     "propertyLabel": "Lideranças Políticas NEAMP person ID",
     "propertyDescription": "identifier for a person in the Lideranças Políticas database of the Núcleo de Estudos em Arte, Mídia e Política (NEAMP) at PUC-SP",
     "propertyAltLabel": "NEAMP leader ID, NEAMP person ID"
+  },
+  {
+    "property": "P15132",
+    "urlFormatter": "https://www.srpskirecnik.com/odrednica/_/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?://(?:www\\.)?srpskirecnik\\.com/odrednica/[^/?#]+/([0-9a-f]{24})/?(?:[?#].*)?"
+      }
+    ],
+    "propertyLabel": "Dictionary of the Serbo-Croatian Literary Language entry ID",
+    "propertyDescription": "identifier for an entry in the digitized 1967–1976 Dictionary of the Serbo-Croatian Literary Language hosted on srpskirecnik.com"
   }
 ]
