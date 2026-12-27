@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: read
+  id-token: write
 
 jobs:
   build:
@@ -37,6 +38,12 @@ jobs:
           pnpm install --frozen-lockfile
           pnpm build
           pnpm test
+
+      - name: Codecov
+        if: matrix.node-version == 26
+        uses: codecov/codecov-action@v7
+        with:
+          use_oidc: true
 
       - name: Lint on Node.js 26
         if: matrix.node-version == 26
