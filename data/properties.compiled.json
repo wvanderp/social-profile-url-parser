@@ -2923,19 +2923,6 @@
     ]
   },
   {
-    "property": "P1146",
-    "propertyLabel": "World Athletics athlete ID",
-    "urlFormatter": "https://worldathletics.org/athletes/$1",
-    "urlPatterns": [
-      {
-        "pattern": "https?:\\/\\/(?:www\\.)?worldathletics\\.org\\/athletes\\/[^\\/]\\/(?:[^?\\/]+-)?0*(\\d+)"
-      },
-      {
-        "pattern": "https?:\\/\\/(?:www\\.)?worldathletics\\.org\\/athletes\\/biographies(?:\\/|\\?)athcode=(\\d+)"
-      }
-    ]
-  },
-  {
     "property": "P1149",
     "propertyLabel": "Library of Congress Classification",
     "urlFormatter": "https://id.loc.gov/authorities/classification/$1",
@@ -15378,7 +15365,7 @@
   {
     "property": "P3766",
     "propertyLabel": "European Athletics athlete ID",
-    "urlFormatter": "https://www.european-athletics.com/home/historical-data/athletes/$1",
+    "urlFormatter": "https://www.european-athletics.com/athletes-data/athletes/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?european-athletics\\.com\\/home\\/historical-data\\/athletes\\/(\\d+)"
@@ -15874,7 +15861,7 @@
   },
   {
     "property": "P3845",
-    "propertyLabel": "TV Guide person ID (former scheme)",
+    "propertyLabel": "TV Guide person ID",
     "urlFormatter": "https://www.tvguide.com/celebrities/wd/$1",
     "urlPatterns": [
       {
@@ -16270,10 +16257,10 @@
   {
     "property": "P3900",
     "propertyLabel": "CONICET person ID",
-    "urlFormatter": "http://www.conicet.gov.ar/new_scp/detalle.php?id=$1&datos_academicos=yes",
+    "urlFormatter": "https://bicyt.conicet.gov.ar/fichas/persona/scp/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?conicet\\.gov\\.ar\\/new_scp\\/detalle\\.php\\?id=(\\d+)&datos_academicos=yes"
+        "pattern": "https:\\/\\/bicyt\\.conicet\\.gov\\.ar\\/fichas\\/persona\\/scp\\/(\\d+)"
       }
     ]
   },
@@ -19789,10 +19776,10 @@
   {
     "property": "P4433",
     "propertyLabel": "Indian Foundation for Butterflies ID",
-    "urlFormatter": "http://www.ifoundbutterflies.org/sp/$1",
+    "urlFormatter": "http://www.ifoundbutterflies.org/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?ifoundbutterflies\\.org\\/sp\\/([0-9]+\\/[A-Za-z][\\-a-z]*)"
+        "pattern": "https?:\\/\\/(?:www\\.)?ifoundbutterflies\\.org\\/[A-Za-z][\\-a-z]*)"
       }
     ]
   },
@@ -20255,7 +20242,7 @@
   {
     "property": "P4504",
     "propertyLabel": "IWRP athlete ID",
-    "urlFormatter": "https://iwrp.net/public/zawodnik/$1-name",
+    "urlFormatter": "https://iwrp.net/zawodnik/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/iwrp\\.net\\/\\?view=contestant&id_zawodnik=(\\d+)"
@@ -28512,10 +28499,10 @@
     "urlFormatter": "https://apps.microsoft.com/detail/$1",
     "urlPatterns": [
       {
-        "pattern": "https:\\/\\/apps\\.microsoft\\.com\\/detail\\/([a-z0-9]{12}|[a-z0-9]{14})"
+        "pattern": "https:\\/\\/apps\\.microsoft\\.com\\/detail\\/([a-z0-9]{14}|[a-z0-9]{12})"
       },
       {
-        "pattern": "https:\\/\\/www\\.microsoft\\.com\\/\\w{2}-\\w{2}\\/p\\/[^\\/]+\\/([a-z0-9]{12}|[a-z0-9]{14})"
+        "pattern": "https:\\/\\/www\\.microsoft\\.com\\/\\w{2}-\\w{2}\\/p\\/[^\\/]+\\/([a-z0-9]{14}|[a-z0-9]{12})"
       },
       {
         "pattern": "https?:\\/\\/(?:www\\.)?xbox\\.com\\/de-\\w\\w\\/games\\/store\\/[^\\/]+\\/([A-Za-z0-9]{12})"
@@ -31877,10 +31864,10 @@
   {
     "property": "P6482",
     "propertyLabel": "Image Archive, Herder Institute",
-    "urlFormatter": "https://bildkatalog/herder-institut.de/bildkatalog/wikidata/$1",
+    "urlFormatter": "https://www.herder-institut.de/bildkatalog/wikidata/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?bildkatalog\\herder-institut\\.de\\/bildkatalog\\/wikidata\\/(Q[1-9]\\d*)"
+        "pattern": "https?:\\/\\/(?:www\\.)?herder-institut\\.de\\/bildkatalog\\/wikidata\\/(Q[1-9]\\d*)"
       }
     ]
   },
@@ -35666,8 +35653,8 @@
   },
   {
     "property": "P7193",
-    "propertyLabel": "YesAsia author ID",
-    "urlFormatter": "https://www.yesasia.com/global/0-aid$1-0-bpt.47-en/list.html",
+    "propertyLabel": "YesAsia person and company ID (archived)",
+    "urlFormatter": "https://web.archive.org/web/0/https://www.yesasia.com/global/0-aid$1-0-bpt.47-en/list.html",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?yesasia\\.com\\/global\\/0-aid(\\d+)"
@@ -52369,7 +52356,7 @@
   {
     "property": "P10172",
     "propertyLabel": "Lambic.Info ID",
-    "urlFormatter": "https://www.lambic.info/index.php?curid=$1",
+    "urlFormatter": "https://web.archive.org/web/*/https://www.lambic.info/index.php?curid=$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/www\\.lambic\\.info\\/index\\.php\\?curid=(\\d+)"
@@ -62196,7 +62183,7 @@
   },
   {
     "property": "P12222",
-    "propertyLabel": "Filmweb.no film ID",
+    "propertyLabel": "Norwegian Filmweb film ID",
     "urlFormatter": "https://www.filmweb.no/streamingguide/film/$1",
     "urlPatterns": [
       {
@@ -70928,8 +70915,11 @@
   {
     "property": "P14093",
     "propertyLabel": "CriticDB game ID",
-    "urlFormatter": "https://criticdb.com/games/request/similar/$1",
+    "urlFormatter": "https://criticdb.com/games/id/$1",
     "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/criticdb\\.com\\/games\\/id\\/(\\d+)"
+      },
       {
         "pattern": "https?:\\/\\/criticdb\\.com\\/games\\/request\\/similar\\/(\\d+)"
       }
@@ -71179,11 +71169,11 @@
   },
   {
     "property": "P14262",
-    "propertyLabel": "MangaBaka manga ID",
+    "propertyLabel": "MangaBaka ID",
     "urlFormatter": "https://mangabaka.org/$1",
     "urlPatterns": [
       {
-        "pattern": "https:\\/\\/mangabaka\\.org\\/(\\d+)"
+        "pattern": "https?:\\/\\/(?:www\\.)?mangabaka\\.org\\/(?:(?:manga|novel|manhwa|manhua|oel|other)\\/)?([1-9]\\d*)"
       }
     ]
   },
@@ -71633,10 +71623,10 @@
   {
     "property": "P14605",
     "propertyLabel": "Pure Adult actress ID",
-    "urlFormatter": "https://pureadult.co.jp/user_data/sp_artist_product.php?aid=$1",
+    "urlFormatter": "https://www.pureadult.co.jp/products.php?aid=$1",
     "urlPatterns": [
       {
-        "pattern": "https:\\/\\/pureadult\\.co\\.jp\\/user_data\\/sp_artist_product\\.php\\?aid=(\\d+)"
+        "pattern": "https:\\/\\/(?:www\\.)?pureadult\\.co\\.jp\\/products\\.php\\?aid=(\\d+)"
       }
     ]
   },
@@ -72258,6 +72248,46 @@
     "urlPatterns": [
       {
         "pattern": "https?://(?:www\\.)?srpskirecnik\\.com/odrednica/[^/?#]+/([0-9a-f]{24})/?(?:[?#].*)?"
+      }
+    ]
+  },
+  {
+    "property": "P15143",
+    "propertyLabel": "KMRB work ID",
+    "urlFormatter": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?rcvNo=$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?kmrb\\.or\\.kr\\/main\\/gd\\/grade\\/selectGradeInfo\\.do\\?rcvNo=(\\-?[1-9]\\d*)"
+      }
+    ]
+  },
+  {
+    "property": "P15153",
+    "propertyLabel": "EPREL registration number",
+    "urlFormatter": "https://eprel.ec.europa.eu/qr/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/eprel\\.ec\\.europa\\.eu\\/(?:qr{{!}}screen\\/product\\/[a-z0-9]+)\\/([1-9]\\d*)"
+      }
+    ]
+  },
+  {
+    "property": "P15154",
+    "propertyLabel": "Error Correction Zoo code ID",
+    "urlFormatter": "https://errorcorrectionzoo.org/c/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/errorcorrectionzoo\\.org\\/c\\/([0-9a-z][0-9a-z_-]*)"
+      }
+    ]
+  },
+  {
+    "property": "P15156",
+    "propertyLabel": "Hatena Blog tag ID",
+    "urlFormatter": "https://d.hatena.ne.jp/keyword/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?://d\\.hatena\\.ne\\.jp/keyword/(.+)"
       }
     ]
   }

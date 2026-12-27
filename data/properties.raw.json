@@ -3332,21 +3332,6 @@
     "propertyAltLabel": "Congress Library Control Number, lccnbib, Library of Congress Card Number (bibliographic), Library of Congress Control Number (bibliographic), LC accession number, LC acquisition ID, LC Control Number (bibliographic), LC edition (LCCN), LC edition ID (LCCN), LC editions (LCCN), Library of Congress Control Number (LCCN bibliographic), LCCN bibliographic ID, bibliographic LCCN, LCCN bibliographic"
   },
   {
-    "property": "P1146",
-    "urlFormatter": "https://worldathletics.org/athletes/$1",
-    "urlPatterns": [
-      {
-        "pattern": "https?:\\/\\/(?:www\\.)?worldathletics\\.org\\/athletes\\/[^\\/]\\/(?:[^?\\/]+-)?0*(\\d+)"
-      },
-      {
-        "pattern": "https?:\\/\\/(?:www\\.)?worldathletics\\.org\\/athletes\\/biographies(?:\\/|\\?)athcode=(\\d+)"
-      }
-    ],
-    "propertyLabel": "World Athletics athlete ID",
-    "propertyDescription": "identifier for athletes in World Athletics database and website",
-    "propertyAltLabel": "IAAF athlete ID, IAAF athlete identifier, International Association of Athletics Federations ID, International Association of Athletics Federations identifier, WAID, World Athletics athlete identifier, worldathletics.org athlete ID, worldathletics.org athlete identifier"
-  },
-  {
     "property": "P1149",
     "urlFormatter": "https://id.loc.gov/authorities/classification/$1",
     "urlPatterns": [
@@ -7206,7 +7191,7 @@
     ],
     "propertyLabel": "X username",
     "propertyDescription": "username on X (formerly Twitter); do not include the '@' symbol",
-    "propertyAltLabel": "x.com, Twitter (X) username, Twitter account, Twitter handle, Twitter username, TWT username, X account, X handle, twitter.com, 𝕏 handle"
+    "propertyAltLabel": "x.com, Twitter (X) username, Twitter account, Twitter handle, Twitter username, TWT username, X account, X handle, twitter.com, 𝕏 handle, X ID"
   },
   {
     "property": "P2003",
@@ -17782,7 +17767,7 @@
   },
   {
     "property": "P3766",
-    "urlFormatter": "https://www.european-athletics.com/home/historical-data/athletes/$1",
+    "urlFormatter": "https://www.european-athletics.com/athletes-data/athletes/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?european-athletics\\.com\\/home\\/historical-data\\/athletes\\/(\\d+)"
@@ -18364,7 +18349,7 @@
         "pattern": "https?:\\/\\/(?:www\\.)?tvguide\\.com\\/celebrities\\/[^#/?]+\\/(\\d+)"
       }
     ],
-    "propertyLabel": "TV Guide person ID (former scheme)",
+    "propertyLabel": "TV Guide person ID",
     "propertyDescription": "ID of a person at TVGuide.com",
     "propertyAltLabel": "tvguide.com ID, tvguide.com person ID"
   },
@@ -18811,10 +18796,10 @@
   },
   {
     "property": "P3900",
-    "urlFormatter": "http://www.conicet.gov.ar/new_scp/detalle.php?id=$1&datos_academicos=yes",
+    "urlFormatter": "https://bicyt.conicet.gov.ar/fichas/persona/scp/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?conicet\\.gov\\.ar\\/new_scp\\/detalle\\.php\\?id=(\\d+)&datos_academicos=yes"
+        "pattern": "https:\\/\\/bicyt\\.conicet\\.gov\\.ar\\/fichas\\/persona\\/scp\\/(\\d+)"
       }
     ],
     "propertyLabel": "CONICET person ID",
@@ -22832,10 +22817,10 @@
   },
   {
     "property": "P4433",
-    "urlFormatter": "http://www.ifoundbutterflies.org/sp/$1",
+    "urlFormatter": "http://www.ifoundbutterflies.org/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?ifoundbutterflies\\.org\\/sp\\/([0-9]+\\/[A-Za-z][\\-a-z]*)"
+        "pattern": "https?:\\/\\/(?:www\\.)?ifoundbutterflies\\.org\\/[A-Za-z][\\-a-z]*)"
       }
     ],
     "propertyLabel": "Indian Foundation for Butterflies ID",
@@ -23362,7 +23347,7 @@
   },
   {
     "property": "P4504",
-    "urlFormatter": "https://iwrp.net/public/zawodnik/$1-name",
+    "urlFormatter": "https://iwrp.net/zawodnik/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/iwrp\\.net\\/\\?view=contestant&id_zawodnik=(\\d+)"
@@ -32805,10 +32790,10 @@
     "urlFormatter": "https://apps.microsoft.com/detail/$1",
     "urlPatterns": [
       {
-        "pattern": "https:\\/\\/apps\\.microsoft\\.com\\/detail\\/([a-z0-9]{12}|[a-z0-9]{14})"
+        "pattern": "https:\\/\\/apps\\.microsoft\\.com\\/detail\\/([a-z0-9]{14}|[a-z0-9]{12})"
       },
       {
-        "pattern": "https:\\/\\/www\\.microsoft\\.com\\/\\w{2}-\\w{2}\\/p\\/[^\\/]+\\/([a-z0-9]{12}|[a-z0-9]{14})"
+        "pattern": "https:\\/\\/www\\.microsoft\\.com\\/\\w{2}-\\w{2}\\/p\\/[^\\/]+\\/([a-z0-9]{14}|[a-z0-9]{12})"
       },
       {
         "pattern": "https?:\\/\\/(?:www\\.)?xbox\\.com\\/de-\\w\\w\\/games\\/store\\/[^\\/]+\\/([A-Za-z0-9]{12})"
@@ -36644,10 +36629,10 @@
   },
   {
     "property": "P6482",
-    "urlFormatter": "https://bildkatalog/herder-institut.de/bildkatalog/wikidata/$1",
+    "urlFormatter": "https://www.herder-institut.de/bildkatalog/wikidata/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?bildkatalog\\herder-institut\\.de\\/bildkatalog\\/wikidata\\/(Q[1-9]\\d*)"
+        "pattern": "https?:\\/\\/(?:www\\.)?herder-institut\\.de\\/bildkatalog\\/wikidata\\/(Q[1-9]\\d*)"
       }
     ],
     "propertyLabel": "Image Archive, Herder Institute",
@@ -41001,14 +40986,14 @@
   },
   {
     "property": "P7193",
-    "urlFormatter": "https://www.yesasia.com/global/0-aid$1-0-bpt.47-en/list.html",
+    "urlFormatter": "https://web.archive.org/web/0/https://www.yesasia.com/global/0-aid$1-0-bpt.47-en/list.html",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?yesasia\\.com\\/global\\/0-aid(\\d+)"
       }
     ],
-    "propertyLabel": "YesAsia author ID",
-    "propertyDescription": "identifier for an author on YesAsia site",
+    "propertyLabel": "YesAsia person and company ID (archived)",
+    "propertyDescription": "identifier for persons and companies on YesAsia site",
     "propertyAltLabel": "Yes Asia author ID"
   },
   {
@@ -59356,7 +59341,7 @@
       }
     ],
     "propertyLabel": "George Eastman Museum people ID",
-    "propertyDescription": "identifier of a person or organization on the People website of the George Eastman Museum",
+    "propertyDescription": "identifier of a person or organization on the  People - George Eastman Museum website",
     "propertyAltLabel": "Eastman Museum people ID, Eastman Museum people identifier, George Eastman Museum people identifier, George Eastman Museum person ID, George Eastman Museum person identifier"
   },
   {
@@ -60280,7 +60265,7 @@
   },
   {
     "property": "P10172",
-    "urlFormatter": "https://www.lambic.info/index.php?curid=$1",
+    "urlFormatter": "https://web.archive.org/web/*/https://www.lambic.info/index.php?curid=$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/www\\.lambic\\.info\\/index\\.php\\?curid=(\\d+)"
@@ -62052,7 +62037,7 @@
     ],
     "propertyLabel": "LDT@Library Authority ID",
     "propertyDescription": "identifier for personal name authorities in LDT @ Library",
-    "propertyAltLabel": "LDT@Library Authority ID, ld.ncl.edu.tw Authority ID, Linked Open Data Taiwan@Library Authority ID"
+    "propertyAltLabel": "ld.ncl.edu.tw Authority ID, LDT@Library Authority ID, Linked Open Data Taiwan@Library Authority ID"
   },
   {
     "property": "P10490",
@@ -71610,7 +71595,7 @@
         "pattern": "https?:\\/\\/(?:www\\.)?filmweb\\.no\\/film\\/([A-Z]{3}\\d{8})"
       }
     ],
-    "propertyLabel": "Filmweb.no film ID",
+    "propertyLabel": "Norwegian Filmweb film ID",
     "propertyDescription": "identifier for a film or TV series on the Norwegian online database Filmweb",
     "propertyAltLabel": "Filmweb film ID, Filmweb ID, Filmweb movie ID, Filmweb.no ID, Filmweb.no movie ID"
   },
@@ -81618,8 +81603,11 @@
   },
   {
     "property": "P14093",
-    "urlFormatter": "https://criticdb.com/games/request/similar/$1",
+    "urlFormatter": "https://criticdb.com/games/id/$1",
     "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/criticdb\\.com\\/games\\/id\\/(\\d+)"
+      },
       {
         "pattern": "https?:\\/\\/criticdb\\.com\\/games\\/request\\/similar\\/(\\d+)"
       }
@@ -81906,11 +81894,12 @@
     "urlFormatter": "https://mangabaka.org/$1",
     "urlPatterns": [
       {
-        "pattern": "https:\\/\\/mangabaka\\.org\\/(\\d+)"
+        "pattern": "https?:\\/\\/(?:www\\.)?mangabaka\\.org\\/(?:(?:manga|novel|manhwa|manhua|oel|other)\\/)?([1-9]\\d*)"
       }
     ],
-    "propertyLabel": "MangaBaka manga ID",
-    "propertyDescription": "identifier for manga on the MangaBaka website"
+    "propertyLabel": "MangaBaka ID",
+    "propertyDescription": "identifier for manga on the MangaBaka website",
+    "propertyAltLabel": "MangaBaka series ID"
   },
   {
     "property": "P14266",
@@ -82424,10 +82413,10 @@
   },
   {
     "property": "P14605",
-    "urlFormatter": "https://pureadult.co.jp/user_data/sp_artist_product.php?aid=$1",
+    "urlFormatter": "https://www.pureadult.co.jp/products.php?aid=$1",
     "urlPatterns": [
       {
-        "pattern": "https:\\/\\/pureadult\\.co\\.jp\\/user_data\\/sp_artist_product\\.php\\?aid=(\\d+)"
+        "pattern": "https:\\/\\/(?:www\\.)?pureadult\\.co\\.jp\\/products\\.php\\?aid=(\\d+)"
       }
     ],
     "propertyLabel": "Pure Adult actress ID",
@@ -82929,7 +82918,8 @@
       }
     ],
     "propertyLabel": "IT History Forum Data Archive ID",
-    "propertyAltLabel": "Data Archive ID, IT History Forum ID, iTA ID"
+    "propertyDescription": "identifier for a person, organisation, event, hardware or software item in the IT History Data Archive, a database of the history of computing in Hungary",
+    "propertyAltLabel": "Data Archive ID, IT History Forum ID, iTA ID, Hungarian IT History Data Archive ID"
   },
   {
     "property": "P15013",
@@ -83073,7 +83063,7 @@
     ],
     "propertyLabel": "Gay Erotic Video Index company ID",
     "propertyDescription": "identifier for a company in the Gay Erotic Video Index",
-    "propertyAltLabel": "GEVI company ID"
+    "propertyAltLabel": "GEVI company ID, GayEroticVideoIndex company ID, GayEroticVideoIndex.com company ID"
   },
   {
     "property": "P15095",
@@ -83095,7 +83085,8 @@
       }
     ],
     "propertyLabel": "Arab Art Authority File ID",
-    "propertyDescription": "identifier for a person, organization or art group in the Arab Art Authority File, maintained by the Dalloul Art Foundation"
+    "propertyDescription": "identifier for a person, organization or art group in the Arab Art Authority File, maintained by the Dalloul Art Foundation",
+    "propertyAltLabel": "AAF ID, AAF identifier"
   },
   {
     "property": "P15109",
@@ -83142,5 +83133,50 @@
     ],
     "propertyLabel": "Dictionary of the Serbo-Croatian Literary Language entry ID",
     "propertyDescription": "identifier for an entry in the digitized 1967–1976 Dictionary of the Serbo-Croatian Literary Language hosted on srpskirecnik.com"
+  },
+  {
+    "property": "P15143",
+    "urlFormatter": "https://www.kmrb.or.kr/main/gd/grade/selectGradeInfo.do?rcvNo=$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?kmrb\\.or\\.kr\\/main\\/gd\\/grade\\/selectGradeInfo\\.do\\?rcvNo=(\\-?[1-9]\\d*)"
+      }
+    ],
+    "propertyLabel": "KMRB work ID",
+    "propertyDescription": "identifier for an work on the KMRB website"
+  },
+  {
+    "property": "P15153",
+    "urlFormatter": "https://eprel.ec.europa.eu/qr/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/eprel\\.ec\\.europa\\.eu\\/(?:qr{{!}}screen\\/product\\/[a-z0-9]+)\\/([1-9]\\d*)"
+      }
+    ],
+    "propertyLabel": "EPREL registration number",
+    "propertyDescription": "registration number of this product model in the European Product Registry for Energy Labelling (EPREL)"
+  },
+  {
+    "property": "P15154",
+    "urlFormatter": "https://errorcorrectionzoo.org/c/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/errorcorrectionzoo\\.org\\/c\\/([0-9a-z][0-9a-z_-]*)"
+      }
+    ],
+    "propertyLabel": "Error Correction Zoo code ID",
+    "propertyDescription": "identifier for a code entry in the Error Correction Zoo, a database of classical and quantum error-correcting codes"
+  },
+  {
+    "property": "P15156",
+    "urlFormatter": "https://d.hatena.ne.jp/keyword/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?://d\\.hatena\\.ne\\.jp/keyword/(.+)"
+      }
+    ],
+    "propertyLabel": "Hatena Blog tag ID",
+    "propertyDescription": "identifier for a tag on Hatena Blog tags, restricted to tags that carry an explanation text inherited from Hatena Keyword (2003-2019)",
+    "propertyAltLabel": "Hatena Keyword ID"
   }
 ]
