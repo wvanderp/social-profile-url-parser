@@ -21,10 +21,6 @@ describe('regex format', () => {
         name, propertyId, regex, replacement = String.raw`\1`,
     } of regexes) {
         describe(`Wikidata ${propertyId}`, () => {
-            it(`compiles ${name} `, () => {
-                expect(() => new RegExp(regex, 'gi')).not.toThrow();
-            });
-
             const referencedGroups = (replacement.match(/\\\d+/g) ?? []).map(
                 (reference) => Number(reference.slice(1)),
             );

@@ -42,6 +42,8 @@
     "lint": "tsc -p tsconfig.lint.json && eslint \"**/*.ts\"",
     "test": "vitest run --coverage",
     "collect": "ts-node ./scripts/collect.ts",
+    "check-examples": "ts-node ./scripts/checkExamples.ts",
+    "fix-next": "ts-node ./scripts/fixNext.ts",
     "compile-data": "ts-node ./scripts/compileData.ts",
     "lint:data": "pnpm run test"
   },

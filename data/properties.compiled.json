@@ -110,10 +110,10 @@
   {
     "property": "P218",
     "propertyLabel": "ISO 639-1 code",
-    "urlFormatter": "https://id.loc.gov/vocabulary/iso639-1/$1",
+    "urlFormatter": "https://id.loc.gov/vocabulary/iso639-1/$1.html",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/id\\.loc\\.gov\\/vocabulary\\/iso639-1\\/([a-z]{2})\\.html"
+        "pattern": "https?:\\/\\/id\\.loc\\.gov\\/vocabulary\\/iso639-1\\/([a-z]{2})(?:\\.(?:html|json|rdf|nt))?\\b"
       }
     ]
   },
@@ -300,11 +300,8 @@
   {
     "property": "P267",
     "propertyLabel": "ATC code",
-    "urlFormatter": "https://www.whocc.no/atc_ddd_index/?code=$1",
+    "urlFormatter": "https://atcddd.fhi.no/atc_ddd_index/?code=$1",
     "urlPatterns": [
-      {
-        "pattern": "https?:\\/\\/(?:www\\.)?whocc\\.no\\/atc_ddd_index\\/\\?code=([A-V]([0-9][0-9]([A-Z]([A-Z]([0-9][0-9])?)?)?)[0-9])"
-      },
       {
         "pattern": "https?:\\/\\/atcddd\\.fhi\\.no\\/atc_ddd_index\\/\\?code=([^?#&]+)"
       }
@@ -446,7 +443,7 @@
   {
     "property": "P352",
     "propertyLabel": "UniProt protein ID",
-    "urlFormatter": "https://www.uniprot.org/uniprot/$1",
+    "urlFormatter": "https://www.uniprot.org/uniprotkb/$1/entry",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?uniprot\\.org\\/uniprotkb\\/([^\\/#?]+)"
@@ -660,7 +657,10 @@
     "urlFormatter": "https://ipni.org/ipni/advAuthorSearch.do?find_abbreviation=$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?ipni\\.org\\/\\?q=author\\sstd:([^?#]+)"
+        "pattern": "https?:\\/\\/(?:www\\.)?ipni\\.org\\/\\?q=author\\+std:([^?#]+)"
+      },
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?ipni\\.org\\/ipni\\/advAuthorSearch\\.do\\?find_abbreviation=(.+)"
       }
     ]
   },
@@ -979,7 +979,7 @@
     "urlFormatter": "https://cbdb.fas.harvard.edu/cbdbapi/person?id=$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/cbdb\\.fas\\.harvard\\.edu\\/cbdbapi\\/person\\.php\\?id=(\\d{7})"
+        "pattern": "https?:\\/\\/cbdb\\.fas\\.harvard\\.edu\\/cbdbapi\\/person(:?\\.php)?\\?id=(\\d{7})"
       }
     ]
   },
@@ -2306,7 +2306,7 @@
     "urlFormatter": "https://hls-dhs-dss.ch/articles/$1",
     "urlPatterns": [
       {
-        "pattern": "https?\\:\\/\\/hls\\-dhs\\-dss\\.ch\\/\\D{2}\\/articles\\/(\\d{6})\\/\\d{4}\\-\\d{2}\\-\\d{2}\\/"
+        "pattern": "https?:\\/\\/(?:www\\.)?hls-dhs-dss\\.ch\\/(?:[a-z]{2}\\/)?articles\\/(\\d{6})(?!\\d)"
       }
     ]
   },
@@ -2919,6 +2919,16 @@
       },
       {
         "pattern": "https?:\\/\\/lccn\\.loc\\.gov\\/(((a(c|fl?|gr)?|b[irs]|c(a?d?|lc|[sxy])|do?|es?|f(i[ae]?)?|g[ms]?|h(a|e[wx]?)?|in?t|j[ax]?|kx?|l(lh|tf)?|m([ams]|ap|ed|i[cdef]|pa?|us)?|n(cn|ex?|[tu]c)|or|p([aop]|h[opq])|r[aceu]?|s(ax?|[cdfgnsu])?|t(b|mp)|u(m|nk)|w(ar)?|[xz])(\\b|-)?|20)?\\d\\d(-\\d{1,5}|(\\b|-)?\\d{6}))\\/?"
+      }
+    ]
+  },
+  {
+    "property": "P1146",
+    "propertyLabel": "World Athletics athlete ID",
+    "urlFormatter": "https://www.worldathletics.org/en/athletes/$1",
+    "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?worldathletics\\.org\\/(?:en\\/)?athletes\\/(?:[^\\/?#]+\\/)?(?:[^\\/?#]+-)?0*(\\d+)"
       }
     ]
   },
@@ -3984,7 +3994,7 @@
     "urlFormatter": "https://www.cancer.gov/types/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?cancer\\.gov\\/([a-z\\-]+)"
+        "pattern": "https?:\\/\\/(?:www\\.)?cancer\\.gov\\/types\\/([a-z\\-]+)"
       }
     ]
   },
@@ -4089,7 +4099,7 @@
     "urlFormatter": "http://ta.sandrart.net/en/person/view/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/ta\\.sandrart\\.net\\/-person-(([1-9]\\d{0,2}|[1-5]\\d{3}))"
+        "pattern": "https?:\\/\\/ta\\.sandrart\\.net\\/(?:-person-|en\\/person\\/view\\/)([1-5]\\d{3}|[1-9]\\d{0,2})(?!\\d)"
       }
     ]
   },
@@ -5721,7 +5731,7 @@
   {
     "property": "P1919",
     "propertyLabel": "Ministry of Education of Chile school ID",
-    "urlFormatter": "https://mi.mineduc.cl/mvc/mime/ficha?rbd=$1",
+    "urlFormatter": "https://admision.mineduc.cl/vitrina-vue/establecimiento/$1",
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?mime\\.mineduc\\.cl\\/mime-web\\/mvc\\/mime\\/ficha\\?rbd=(\\d{1,5})"
@@ -5937,7 +5947,7 @@
     "urlFormatter": "https://www.discogs.com/master/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?discogs\\.com\\/(?:[a-z]+\\/)?(?:[^\\/]+\\/)?master\\/([1-9][0-9]*)(?:-[a-zA-Z0-9-]+)"
+        "pattern": "https?:\\/\\/(?:www\\.)?discogs\\.com\\/(?:[a-z]+\\/)?(?:[^\\/\\s]+\\/)?master\\/([1-9][0-9]*)"
       }
     ]
   },
@@ -7252,6 +7262,9 @@
     "urlFormatter": "https://mbl.ub.ovgu.de/Biografien/$1.htm",
     "urlPatterns": [
       {
+        "pattern": "https?:\\/\\/(:?www\\.)?mbl\\.ub\\.ovgu\\.de\\/Biografien\\/(\\d{4})\\.htm"
+      },
+      {
         "pattern": "https?:\\/\\/www15\\.ovgu\\.de\\/mbl\\/Biografien\\/(\\d{4})\\.htm"
       }
     ]
@@ -7568,7 +7581,7 @@
   },
   {
     "property": "P2369",
-    "propertyLabel": "Soccerway/Scorebar player ID (archived)",
+    "propertyLabel": "Soccerway/Scorebar player ID number (archived)",
     "urlFormatter": "https://web.archive.org/web/*/https://int.soccerway.com/players/-/$1/",
     "urlPatterns": [
       {
@@ -7889,7 +7902,7 @@
     "urlFormatter": "http://panarcticflora.org/taxon/$1",
     "urlPatterns": [
       {
-        "pattern": "http(?:s)?:\\/\\/http://panarcticflora.org/taxon/(\\d+)"
+        "pattern": "http(?:s)?:\\/\\/panarcticflora\\.org\\/taxon\\/(\\d+)"
       }
     ]
   },
@@ -8587,7 +8600,7 @@
     "urlFormatter": "https://www.echa.europa.eu/substance-information/-/substanceinfo/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/echa\\.europa\\.eu\\/substance-information\\/-\\/substanceinfo\\/(\\d{3}\\.\\d{3}\\.\\d{3})"
+        "pattern": "https?:\\/\\/(?:www\\.)?echa\\.europa\\.eu\\/substance-information\\/-\\/substanceinfo\\/(\\d{3}\\.\\d{3}\\.\\d{3})"
       }
     ]
   },
@@ -8867,7 +8880,7 @@
     "urlFormatter": "https://mek.oszk.hu/$1",
     "urlPatterns": [
       {
-        "pattern": "http(?:s)?:\\/\\/mek\\.oszk\\.hu\\/([\\d]+\\/[\\d]+)"
+        "pattern": "https?:\\/\\/mek\\.oszk\\.hu\\/([\\d]+\\/[\\d]+)"
       }
     ]
   },
@@ -10169,6 +10182,9 @@
     "urlFormatter": "https://evsexplore.semantics.cancer.gov/evsexplore/concept/ncim/$1",
     "urlPatterns": [
       {
+        "pattern": "https?:\\/\\/evsexplore\\.semantics\\.cancer\\.gov\\/evsexplore\\/concept\\/ncim\\/(C\\w\\d{6})"
+      },
+      {
         "pattern": "https?:\\/\\/ncim-stage\\.nci\\.nih\\.gov\\/ncimbrowser\\/ConceptReport\\.jsp\\?dictionary=NCI\\sMetathesaurus&code=(C\\w\\d{6})"
       }
     ]
@@ -10638,6 +10654,9 @@
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/untappd\\.com\\/brewery\\/([1-9]\\d+)"
+      },
+      {
+        "pattern": "https?:\\/\\/untappd\\.com\\/w\\/brewery\\/([1-9]\\d+)"
       }
     ]
   },
@@ -11975,7 +11994,7 @@
     "urlFormatter": "https://www.nytimes.com/topic/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?nytimes\\.com\\/topic((?:|\\/company|\\/destination|\\/organization|\\/person|\\/subject)\\/[a-z][a-z\\-\\d]{1,100})"
+        "pattern": "https?:\\/\\/(?:www\\.)?nytimes\\.com\\/topic\\/((?:company|destination|organization|person|subject)\\/[a-z][a-z\\-\\d]{1,100})"
       }
     ]
   },
@@ -12617,6 +12636,9 @@
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?legislation\\.gov\\.uk\\/([a-z]+\\/\\d+\\/\\d+)"
+      },
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?legislation\\.gov\\.uk\\/id\\/([a-z]+\\/\\d+\\/\\d+)"
       }
     ]
   },
@@ -13385,6 +13407,9 @@
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/packages\\.ubuntu\\.com\\/[a-z-]+\\/([a-z-]+)"
+      },
+      {
+        "pattern": "https?:\\/\\/packages\\.ubuntu\\.com\\/search\\?keywords=([a-z-]+)"
       }
     ]
   },
@@ -13580,7 +13605,7 @@
     "urlFormatter": "https://www.dn.se/om/$1/",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?dn\\.se\\/om\\/([a-z0-9\\-])\\/"
+        "pattern": "https?:\\/\\/(?:www\\.)?dn\\.se\\/om\\/([a-z0-9\\-]+)"
       }
     ]
   },
@@ -14997,7 +15022,7 @@
     "urlFormatter": "https://www.tennis.com.au/fan-zone/australian-players/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?tennis\\.com\\.au\\/player-profiles\\/([a-z-'’]+)"
+        "pattern": "https?:\\/\\/(?:www\\.)?tennis\\.com\\.au\\/(?:fan-zone\\/australian-players|player-profiles)\\/([a-z'’-]+)"
       }
     ]
   },
@@ -15047,10 +15072,10 @@
     "urlFormatter": "https://www.kmdb.or.kr/db/kor/detail/movie/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?kmdb\\.or\\.kr\\/db\\/kor\\/detail\\/movie\\/[A-Z]\\/(\\d{5})"
+        "pattern": "https?:\\/\\/(?:www\\.)?kmdb\\.or\\.kr\\/db\\/kor\\/detail\\/movie\\/([A-Z]\\/\\d{5})"
       },
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?kmdb\\.or\\.kr\\/eng\\/db\\/kor\\/detail\\/movie\\/[A-Z]\\/(\\d{5})\\/credit"
+        "pattern": "https?:\\/\\/(?:www\\.)?kmdb\\.or\\.kr\\/eng\\/db\\/kor\\/detail\\/movie\\/([A-Z]\\/\\d{5})\\/credit"
       }
     ]
   },
@@ -15824,6 +15849,9 @@
     "propertyLabel": "Tab4u song ID",
     "urlFormatter": "https://www.tab4u.com/songs/song?id=$1",
     "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?tab4u\\.com\\/songs\\/song\\?id=([1-9]\\d*)"
+      },
       {
         "pattern": "https?:\\/\\/(?:www\\.)?tab4u\\.com\\/tabs\\/songs\\/([1-9]\\d*)_"
       }
@@ -17788,8 +17816,14 @@
   {
     "property": "P4095",
     "propertyLabel": "Principal Galaxies Catalogue ID",
-    "urlFormatter": "http://atlas.obs-hp.fr/hyperleda/ledacat.cgi?PGC$1",
+    "urlFormatter": "https://leda.sao.ru/object/$1",
     "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/atlas\\.obs-hp\\.fr\\/hyperleda\\/ledacat\\.cgi\\?PGC(\\d+)"
+      },
+      {
+        "pattern": "https?:\\/\\/leda\\.sao\\.ru\\/object\\/([1-9]\\d*)"
+      },
       {
         "pattern": "https?:\\/\\/ned\\.ipac\\.caltech\\.edu\\/cgi-bin\\/objsearch\\?extend=yes&objname=PGC\\+(\\d+)"
       }
@@ -18642,7 +18676,7 @@
     "urlFormatter": "https://emuseum.nich.go.jp/detail?content_base_id=$1&content_pict_id=0",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?emuseum\\.nich\\.go\\.jp\\/detail(?:\\/|\\?.+content_base_id=)([1-9]\\d{5})"
+        "pattern": "https?:\\/\\/(?:www\\.)?emuseum\\.nich\\.go\\.jp\\/detail(?:.+content_base_id=)([1-9]\\d{5})"
       }
     ]
   },
@@ -19779,7 +19813,7 @@
     "urlFormatter": "http://www.ifoundbutterflies.org/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?ifoundbutterflies\\.org\\/[A-Za-z][\\-a-z]*)"
+        "pattern": "https?:\\/\\/(?:www\\.)?ifoundbutterflies\\.org\\/sp\\/([A-Za-z][\\-a-z]*)"
       }
     ]
   },
@@ -20646,6 +20680,9 @@
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/baseball-museum\\.or\\.jp\\/baseball-of-famers\\/hof-(\\d{3})\\/"
+      },
+      {
+        "pattern": "https?:\\/\\/baseball-museum\\.or\\.jp\\/hall-of-famers\\/hof-(\\d{3})\\/"
       }
     ]
   },
@@ -21146,6 +21183,9 @@
       },
       {
         "pattern": "https?:\\/\\/(?:www\\.)?philamuseum\\.org\\/collections\\/permanent\\/(\\d+)\\.html"
+      },
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?philamuseum\\.org\\/objects\\/(\\d+)"
       }
     ]
   },
@@ -22728,7 +22768,7 @@
     "urlFormatter": "https://www.ffr.fr/equipe-de-france/rugby-a-7/france-7/joueurs/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?ffr\\.fr\\/equipe-de-france\\/rugby-a-xv\\/xv-de-france-masculin\\/joueurs\\/([^#?\\/]+)"
+        "pattern": "https?:\\/\\/(?:www\\.)?ffr\\.fr\\/equipe-de-france\\/rugby-a-7\\/france-7\\/joueurs\\/([^#?\\/\\s]+)"
       }
     ]
   },
@@ -28419,7 +28459,7 @@
     "urlFormatter": "https://aims.niassembly.gov.uk/mlas/details.aspx?&aff=&per=$1&sel=&ind=0&prv=0",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/aims\\.niassembly\\.gov\\.uk\\/mlas\\/details\\.aspx\\?sel=&ind=&prv=&per=(\\d+)"
+        "pattern": "https?:\\/\\/aims\\.niassembly\\.gov\\.uk\\/mlas\\/details\\.aspx\\?\\&aff=\\&per=(\\d+)"
       }
     ]
   },
@@ -32546,7 +32586,7 @@
     "urlFormatter": "https://www.xing.com/pages/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?xing\\.com\\/pages\\/(\\X*)"
+        "pattern": "https?:\\/\\/(?:www\\.)?xing\\.com\\/pages\\/([a-z\\X]*)"
       }
     ]
   },
@@ -34191,6 +34231,9 @@
     "propertyLabel": "Gambay ID",
     "urlFormatter": "https://gambay.com.au/languages?language=$1",
     "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/gambay\\.com\\.au\\/(?:map|languages)\\?language=((?:[A-Za-z]| |’|'|-|\\+|ä|ŋ|ŭ|é){2,30})"
+      },
       {
         "pattern": "https?:\\/\\/gambay\\.com\\.au\\/(map|languages)\\/(([A-Za-z]| |’|'|-|\\+|ä|ŋ|ŭ|é){2,30})"
       }
@@ -36178,7 +36221,10 @@
     "urlFormatter": "https://www.grammy.com/artists/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?grammy\\.com\\/grammys\\/artists\\/([a-z\\d][a-z\\d-]+[a-z\\d])"
+        "pattern": "https?:\\/\\/(?:www\\.)?grammy\\.com\\/artists\\/([a-z\\d][a-z\\d-]+[a-z\\d]\\/\\d+)"
+      },
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?grammy\\.com\\/grammys\\/artists\\/([a-z\\d][a-z\\d-]+[a-z\\d]\\/\\d+)"
       }
     ]
   },
@@ -39087,6 +39133,9 @@
     "propertyLabel": "PersonalData.IO ID",
     "urlFormatter": "https://wiki.personaldata.io/entity/$1",
     "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/wiki\\.personaldata\\.io\\/entity\\/(Q[1-9]\\d*)"
+      },
       {
         "pattern": "https?:\\/\\/wiki\\.personaldata\\.io\\/wiki\\/Item\\:(Q[1-9]\\d*)"
       }
@@ -42189,14 +42238,14 @@
   },
   {
     "property": "P8259",
-    "propertyLabel": "Flashscore player ID",
+    "propertyLabel": "Flashscore player ID (new Soccerway player ID)",
     "urlFormatter": "https://www.flashscore.com/player/$1/",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/\\w+\\.soccerway\\.com\\/player\\/[a-z\\-\\d]+\\/([a-zA-Z\\d]+)"
+        "pattern": "https?:\\/\\/(?:\\w+\\.)?soccerway\\.com\\/player\\/([a-z\\-\\d]+\\/[a-zA-Z\\d]+)"
       },
       {
-        "pattern": "https?:\\/\\/www\\.flashscore\\.com\\/player\\/[a-z\\-\\d]+\\/([a-zA-Z\\d]+)"
+        "pattern": "https?:\\/\\/www\\.flashscore\\.com\\/player\\/([a-z\\-\\d]+\\/[a-zA-Z\\d]+)"
       }
     ]
   },
@@ -42939,7 +42988,7 @@
     "urlFormatter": "http://www.anydecentmusic.com/review/$1/_.aspx",
     "urlPatterns": [
       {
-        "pattern": "http:\\/\\/(?:www\\.)?anydecentmusic\\.com\\/review\\/(\\d+)\\/_\\.aspx"
+        "pattern": "https?:\\/\\/(?:www\\.)?anydecentmusic\\.com\\/review\\/(\\d+)\\/_\\.aspx"
       }
     ]
   },
@@ -43405,7 +43454,7 @@
     "urlFormatter": "https://www2.nhk.or.jp/archives/articles/?id=$1_00000",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/www2\\.nhk\\.or\\.jp\\/archives\\/articles\\/?id=(D\\d{10})_00000"
+        "pattern": "https?:\\/\\/www2\\.nhk\\.or\\.jp\\/archives\\/articles\\/\\?id=(D\\d{10})_00000"
       }
     ]
   },
@@ -45262,7 +45311,7 @@
     "urlFormatter": "https://openreview.net/group?id=$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/openreview\\.net\\/group\\?id=([^&])"
+        "pattern": "https?:\\/\\/(?:www\\.)?openreview\\.net\\/group\\?id=([\\w.\\/%-]*\\w)"
       }
     ]
   },
@@ -45351,6 +45400,9 @@
     "propertyLabel": "DataTrek identifier",
     "urlFormatter": "https://data.wikitrek.org/entity/$1",
     "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/data\\.wikitrek\\.org\\/entity\\/(Q\\d+)"
+      },
       {
         "pattern": "https?:\\/\\/data\\.wikitrek\\.org\\/wiki\\/Item\\:(Q\\d+)"
       }
@@ -45756,7 +45808,7 @@
     "urlFormatter": "http://www.sfli.it/soci/$1/",
     "urlPatterns": [
       {
-        "pattern": "http:\\/\\/(?:www\\.)?sfli\\.it\\/soci\\/(([a-z-]|\\d){1,128})",
+        "pattern": "https?:\\/\\/(?:www\\.)?sfli\\.it\\/soci\\/([a-z\\d-]{1,128})",
         "replacement": "\\1"
       }
     ]
@@ -46073,7 +46125,7 @@
     "urlFormatter": "https://songlexikon.de/songs/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/songlexikon\\.de\\/songs\\/([-a-z0-9]+)\\/"
+        "pattern": "https?:\\/\\/songlexikon\\.de\\/songs\\/([-a-z0-9]+)\\/?"
       }
     ]
   },
@@ -49074,7 +49126,7 @@
     "urlFormatter": "https://www.musikaberria.eus/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(www\\.)?badok\\.eus\\/euskal-musika\\/([a-z0-9-]+(\\/[a-z0-9-]+)?)"
+        "pattern": "https?:\\/\\/(?:www\\.)?badok\\.eus\\/euskal-musika\\/([a-z0-9-]+(?:\\/[a-z0-9-]+)?)"
       }
     ]
   },
@@ -49427,7 +49479,7 @@
     "urlFormatter": "https://www.badkartan.se/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?badkartan\\.se\\/(\\d{7})"
+        "pattern": "https?:\\/\\/(?:www\\.)?badkartan\\.se\\/(\\d+)"
       }
     ]
   },
@@ -50184,10 +50236,13 @@
   {
     "property": "P9774",
     "propertyLabel": "BNM bibliographic record ID",
-    "urlFormatter": "http://koha.educacion.gob.ar/cgi-bin/koha/opac-detail.pl?biblionumber=$1",
+    "urlFormatter": "https://bnm-catalogo.educacion.gob.ar/cgi-bin/koha/opac-detail.pl?biblionumber=$1",
     "urlPatterns": [
       {
-        "pattern": "http:\\/\\/koha\\.educacion\\.gob\\.ar\\/cgi\\-bin\\/koha\\/opac\\-detail\\.pl\\?biblionumber=(\\d{4,6})"
+        "pattern": "https?:\\/\\/bnm-catalogo\\.educacion\\.gob\\.ar\\/cgi-bin\\/koha\\/opac-detail\\.pl\\?biblionumber=(\\d{4,6})"
+      },
+      {
+        "pattern": "https?:\\/\\/koha\\.educacion\\.gob\\.ar\\/cgi-bin\\/koha\\/opac-detail\\.pl\\?biblionumber=(\\d{4,6})"
       }
     ]
   },
@@ -52514,7 +52569,7 @@
     "urlFormatter": "https://www.f6s.com/$1",
     "urlPatterns": [
       {
-        "pattern": "https:\\/\\/(?:.+\\.)?f6s\\.com\\/company\\/([^#\\/?]+)"
+        "pattern": "https?:\\/\\/(?:[a-z0-9-]+\\.)?f6s\\.com\\/(?:company\\/|(?!(?:companies|company|member|software|programs|jobs|blog|about|login|signup)(?![a-z0-9_-]))(?![a-z0-9_.-]+\\/[^?#\\s]))([a-z0-9][a-z0-9_-]*)"
       }
     ]
   },
@@ -52745,7 +52800,7 @@
     "urlFormatter": "https://www.abc.net.au/triplejunearthed/artist/$1/",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?abc\\.net\\.au\\/triplejunearthed\\/artist\\/(.+)\\/?"
+        "pattern": "https?:\\/\\/(?:www\\.)?abc\\.net\\.au\\/triplejunearthed\\/artist\\/([^\\/?#\\s]+)\\/?"
       }
     ]
   },
@@ -52993,6 +53048,9 @@
     "propertyLabel": "Apple Podcasts episode ID",
     "urlFormatter": "https://podcasts.apple.com/us/podcast/_?i=$1",
     "urlPatterns": [
+      {
+        "pattern": "https?:\\/\\/podcasts\\.apple\\.com\\/(?:[a-z]+\\/)?podcast\\/_\\?i=(\\d+)"
+      },
       {
         "pattern": "https?:\\/\\/podcasts\\.apple\\.com\\/(?:[a-z]+\\/)?podcast\\/(?:[^\\/]+\\/)?id(?:\\d+)\\?i=(\\d+)"
       }
@@ -53590,7 +53648,7 @@
     "urlFormatter": "https://chgk.tvigra.ru/znatoki/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/chgk\\.tvigra\\.ru\\/znatoki\\/([^\\sA-Z\\d\\W\\_]+)"
+        "pattern": "https?:\\/\\/chgk\\.tvigra\\.ru\\/znatoki\\/([a-z]+)"
       }
     ]
   },
@@ -54772,7 +54830,10 @@
     "urlFormatter": "https://www.huijiwiki.com/wiki/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/([^\\.]+)\\.huijiwiki\\.com\\/wiki\\/([^\\/]+)",
+        "pattern": "https?:\\/\\/(?:www\\.)?huijiwiki\\.com\\/wiki\\/([a-z0-9-]+:[^?#\\s]+)"
+      },
+      {
+        "pattern": "https?:\\/\\/(?!www\\.)([a-z0-9-]+)\\.huijiwiki\\.com\\/wiki\\/([^?#\\s]+)",
         "replacement": "\\1:\\2"
       }
     ]
@@ -54872,7 +54933,7 @@
     "urlFormatter": "https://www.eionet.europa.eu/gemet/en/concept/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www)?\\.eionet\\.europa\\.eu\\/gemet\\/[a-z]{2}\\/concept\\/(\\d{1,5})"
+        "pattern": "https?:\\/\\/(?:www\\.)?eionet\\.europa\\.eu\\/gemet\\/[a-z]{2}\\/concept\\/(\\d{1,5})"
       }
     ]
   },
@@ -56628,7 +56689,7 @@
     "urlFormatter": "https://www.parliament.sa.gov.au/Search/Member?type=member&id=$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?parliament\\.sa\\.gov\\.au/Search/Member?type=member&id=(\\d{1,4})"
+        "pattern": "https?:\\/\\/(?:www\\.)?parliament\\.sa\\.gov\\.au\\/Search\\/Member\\?type=member&id=(\\d{1,4})"
       }
     ]
   },
@@ -57130,7 +57191,7 @@
     "urlFormatter": "https://observation.org/locations/$1/",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/observation\\.org\\/location\\/([1-9]\\d*)\\/?"
+        "pattern": "https?:\\/\\/observation\\.org\\/locations\\/(?:provinces\\/)?([1-9]\\d*)\\/?"
       }
     ]
   },
@@ -60185,7 +60246,10 @@
     "urlFormatter": "http://bccofmcap.org/cgi-bin/koha/opac-authoritiesdetail.pl?marc=1&authid=$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/bccofmcap\\.org\\/cgi-bin\\/koha\\/opac-authoritiesdetail\\.pl\\?mark\\=1\\&authid\\=([1-9]\\d*)\\/?"
+        "pattern": "https?:\\/\\/bccofmcap\\.org\\/cgi-bin\\/koha\\/opac-authoritiesdetail\\.pl\\?authid\\=([1-9]\\d*)\\/?"
+      },
+      {
+        "pattern": "https?:\\/\\/bccofmcap\\.org\\/cgi-bin\\/koha\\/opac-authoritiesdetail\\.pl\\?marc\\=1\\&authid\\=([1-9]\\d*)\\/?"
       }
     ]
   },
@@ -62847,6 +62911,9 @@
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?bahnhof\\.de\\/downloads\\/(?:replacement-service-maps|station-plans)\\/(\\d+)\\.pdf"
+      },
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?db\\.info\\/(?:en\\/)?id\\/(\\d+)"
       }
     ]
   },
@@ -64842,6 +64909,9 @@
     "urlPatterns": [
       {
         "pattern": "https?:\\/\\/(?:www\\.)?govtrack\\.us\\/congress\\/members\\/\\w+\\/([1-9]\\d*)"
+      },
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?govtrack\\.us\\/congress\\/person\\.xpd\\?id=([1-9]\\d*)"
       }
     ]
   },
@@ -67194,7 +67264,7 @@
     "urlFormatter": "https://www.sapere.it/sapere/dizionari/dizionari/Italiano/$1.html",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)sapere\\.it\\/sapere\\/dizionari\\/dizionari\\/Italiano\\/(.+?)\\.html"
+        "pattern": "https?:\\/\\/(?:www\\.)?sapere\\.it\\/sapere\\/dizionari\\/dizionari\\/Italiano\\/(.+?)\\.html"
       }
     ]
   },
@@ -67936,7 +68006,10 @@
     "urlFormatter": "https://data.judaicalink.org/data/gnd/$1",
     "urlPatterns": [
       {
-        "pattern": "https:\\/\\/data\\.judaicalink\\.org\\/data\\/html\\/gnd\\/(^1[0-9]{7,8}[0-9X]$)"
+        "pattern": "https:\\/\\/data\\.judaicalink\\.org\\/data\\/html\\/gnd\\/(1[0-9]{7,8}[0-9X])"
+      },
+      {
+        "pattern": "https?:\\/\\/data\\.judaicalink\\.org\\/data\\/gnd\\/(1[0-9]{7,8}[0-9X])"
       }
     ]
   },
@@ -69975,7 +70048,7 @@
     "urlFormatter": "https://deafmovie.org/title/$1",
     "urlPatterns": [
       {
-        "pattern": "https:\\/\\/deafmovie\\.org\\/title\\/([a-z0-9\\-]+)\\/"
+        "pattern": "https:\\/\\/deafmovie\\.org\\/title\\/([a-z0-9\\-]+)\\/?"
       }
     ]
   },
@@ -70041,7 +70114,10 @@
     "urlFormatter": "https://www.siv.archives-nationales.culture.gouv.fr/siv/UD/FRAN_IR_061027/hfmin19_$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?siv\\.archives-nationales\\.culture\\.gouv\\.fr\\/siv\\/IR\\/FRAN_IR_061027\\/([1-9][0-9]*)"
+        "pattern": "https?:\\/\\/(?:www\\.)?siv\\.archives-nationales\\.culture\\.gouv\\.fr\\/siv\\/rechercheconsultation\\/consultation\\/ir\\/consultationIR\\.action\\?irId=FRAN_IR_061027&udId=hfmin19_([1-9]\\d*)"
+      },
+      {
+        "pattern": "https?:\\/\\/(?:www\\.)?siv\\.archives-nationales\\.culture\\.gouv\\.fr\\/siv\\/UD\\/FRAN_IR_061027\\/hfmin19_([1-9]\\d*)"
       }
     ]
   },
@@ -70124,7 +70200,7 @@
     "urlFormatter": "https://www.swissfilms.ch/de/person/-/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?swissfilms\\.ch\\/de\\/person\\/[^\\/]+\\/(([0-9a-f]{4})(?1){7})"
+        "pattern": "https?:\\/\\/(?:www\\.)?swissfilms\\.ch\\/de\\/person\\/[^\\/]+\\/([0-9a-f]{32})"
       }
     ]
   },
@@ -70888,7 +70964,7 @@
     "urlFormatter": "https://www.biographi.ca/en/topics/topic-match-list.php?id=$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:www\\.)?biographi\\.ca\\/(fr)?(en)?\\/topics\\/\\topic-match-list.php?id=(\\d+)"
+        "pattern": "https?:\\/\\/(?:www\\.)?biographi\\.ca\\/(?:fr)?(?:en)?\\/topics\\/topic-match-list\\.php\\?id=(\\d+)"
       }
     ]
   },
@@ -72020,10 +72096,7 @@
     "urlFormatter": "https://dic.nicovideo.jp/id/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/(?:dic\\.nicovideo\\.jp\\/id"
-      },
-      {
-        "pattern": "nico\\.ms\\/dic)\\/([1-9]\\d*)\\/?"
+        "pattern": "https?:\\/\\/(?:dic\\.nicovideo\\.jp\\/id|nico\\.ms\\/dic)\\/([1-9]\\d*)\\/?"
       }
     ]
   },
@@ -72267,7 +72340,7 @@
     "urlFormatter": "https://eprel.ec.europa.eu/qr/$1",
     "urlPatterns": [
       {
-        "pattern": "https?:\\/\\/eprel\\.ec\\.europa\\.eu\\/(?:qr{{!}}screen\\/product\\/[a-z0-9]+)\\/([1-9]\\d*)"
+        "pattern": "https?:\\/\\/eprel\\.ec\\.europa\\.eu\\/(?:qr|screen\\/product\\/[a-z0-9]+)\\/([1-9]\\d*)"
       }
     ]
   },

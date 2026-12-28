@@ -45,12 +45,17 @@ jobs:
         if: github.event_name != 'release'
         run: pnpm collect
 
+      - name: Report URL patterns that do not match their own examples
+        if: github.event_name != 'release'
+        continue-on-error: true
+        run: pnpm check-examples
+
       - name: Commit and push collected Wikidata data
         if: github.event_name != 'release'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/properties.raw.json data/properties.compiled.json
+          git add data/properties.raw.json data/properties.compiled.json data/exampleExemptions.json data/prefixExemptions.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh Wikidata data"
             git push origin HEAD:main

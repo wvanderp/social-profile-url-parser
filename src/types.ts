@@ -19,6 +19,14 @@ export type CompiledProperty = {
 export type RawProperty = CompiledProperty & {
     propertyDescription?: string;
     propertyAltLabel?: string;
+    /**
+     * Every P1630 formatter that is not deprecated, used to check the URL patterns.
+     */
+    urlFormatters?: string[];
+    /**
+     * Identifiers from the property's Wikidata examples, used to check the URL patterns.
+     */
+    examples?: string[];
 };
 
 export type ParseResult = {

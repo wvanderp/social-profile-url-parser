@@ -3,8 +3,19 @@
 
 import { version } from '../package.json';
 import type { RawProperty } from '../src/types';
-import { writeCompiledProperties, writeRawProperties } from './dataFiles';
+import {
+    updateExampleExemptions, updatePrefixExemptions, writeCompiledProperties, writeRawProperties,
+} from './dataFiles';
 import stripAnchors from './stripAnchors';
+
+interface ValuesResponse {
+    results: {
+        bindings: {
+            property: { value: string };
+            value: { value: string };
+        }[];
+    };
+}
 
 interface WikidataResponse {
     head: {
@@ -76,12 +87,36 @@ SELECT ?property ?urlPattern ?urlPatternReplacement ?urlFormatter ?propertyLabel
 ORDER BY (xsd:integer(STRAFTER(STR(?property), "P")))
 `;
 
-const url = `https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(query)}`;
+const formattersQuery = `
+#Every URL formatter that is not deprecated
+SELECT DISTINCT ?property ?value WHERE {
+  ?property wikibase:propertyType wikibase:ExternalId;
+            p:P1630 ?statement.
+  ?statement ps:P1630 ?value;
+             wikibase:rank ?rank.
+  FILTER(?rank != wikibase:DeprecatedRank)
+}
+`;
+
+const examplesQuery = `
+#The identifiers in the examples for items, lexemes, forms, senses, media files and properties
+SELECT DISTINCT ?property ?value WHERE {
+  ?property wikibase:propertyType wikibase:ExternalId;
+            wikibase:qualifier ?qualifier.
+  VALUES ?example { p:P1855 p:P5192 p:P5193 p:P5977 p:P6685 p:P2271 }
+  ?property ?example ?statement.
+  ?statement ?qualifier ?value;
+             wikibase:rank ?rank.
+  FILTER(?rank != wikibase:DeprecatedRank && isLiteral(?value))
+}
+`;
+
 const DEFAULT_USER_AGENT = `social-profile-url-parser/${version} (https://github.com/wvanderp/social-profile-url-parser)`;
 const userAgent = process.env.WIKIMEDIA_USER_AGENT ?? DEFAULT_USER_AGENT;
 const requestTimeoutMs = 60_000;
 
-const fetchWikidata = async (): Promise<WikidataResponse> => {
+const fetchWikidata = async <T>(sparql: string): Promise<T> => {
+    const url = `https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(sparql)}`;
     // this script only runs in Node, which has fetch built in
     // eslint-disable-next-line compat/compat
     const response = await fetch(url, {
@@ -96,15 +131,33 @@ const fetchWikidata = async (): Promise<WikidataResponse> => {
         throw new Error(`Wikidata request failed with status ${response.status} ${response.statusText}`);
     }
 
-    return await response.json() as WikidataResponse;
+    return await response.json() as T;
+};
+
+const compareText = (a: string, b: string) => a.localeCompare(b);
+
+const getPropertyId = (uri: string) => uri.split('/').pop() ?? '';
+
+const groupValues = ({ results }: ValuesResponse): Map<string, string[]> => {
+    const valuesByProperty = new Map<string, string[]>();
+    for (const { property, value } of results.bindings) {
+        const propertyId = getPropertyId(property.value);
+        valuesByProperty.set(propertyId, [...valuesByProperty.get(propertyId) ?? [], value.value]);
+    }
+
+    return valuesByProperty;
 };
 
 const run = async () => {
     console.log('Updating properties.raw.json and properties.compiled.json...');
-    console.log(`url: ${url}`);
     console.log(`Using User-Agent: ${userAgent}`);
 
-    const data = await fetchWikidata();
+    // eslint-disable-next-line compat/compat
+    const [data, formatters, examples] = await Promise.all([
+        fetchWikidata<WikidataResponse>(query),
+        fetchWikidata<ValuesResponse>(formattersQuery).then(groupValues),
+        fetchWikidata<ValuesResponse>(examplesQuery).then(groupValues),
+    ]);
     console.log('Got results, writing to file...');
 
     // pull out the data from the response
@@ -163,12 +216,16 @@ const run = async () => {
             urlPatterns: property.urlPatterns.toSorted(
                 (a, b) => a.pattern.localeCompare(b.pattern),
             ),
+            urlFormatters: formatters.get(property.property)?.toSorted(compareText),
+            examples: examples.get(property.property)?.toSorted(compareText),
         }));
 
     // the raw file keeps everything Wikidata returned, including duplicates,
     // so the data tests can report them
     writeRawProperties(sortedProperties);
     writeCompiledProperties(sortedProperties);
+    updateExampleExemptions(sortedProperties);
+    updatePrefixExemptions(sortedProperties);
 };
 
 // eslint-disable-next-line unicorn/prefer-top-level-await
